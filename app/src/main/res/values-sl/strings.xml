@@ -608,7 +608,7 @@
     <string name="animations_wobble_label">Guganje</string>
     <string name="animations_zoom_label">Povečava</string>
     <string name="animations_zoom_pop_label">Povečava s skokom</string>
-    <string name="app_name">Tipkovnica WM</string>
+    <string name="app_name">WM键盘（定制）</string>
     <string name="app_shortcuts_home_add_subtitle">Izberite orodje in potrdite, kam ga postavi vaš zaganjalnik</string>
     <string name="app_shortcuts_home_add_title">Dodaj orodje na domači zaslon</string>
     <string name="app_shortcuts_home_group">Domači zaslon</string>

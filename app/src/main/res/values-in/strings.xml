@@ -608,7 +608,7 @@
     <string name="animations_wobble_label">Goyangan</string>
     <string name="animations_zoom_label">Zum</string>
     <string name="animations_zoom_pop_label">Zoom pop</string>
-    <string name="app_name">Papan Ketik WM</string>
+    <string name="app_name">WM键盘（定制）</string>
     <string name="app_shortcuts_home_add_subtitle">Pilih alat, lalu konfirmasikan tempat peluncur Anda menempatkannya</string>
     <string name="app_shortcuts_home_add_title">Tambahkan alat ke layar utama</string>
     <string name="app_shortcuts_home_group">Layar beranda</string>

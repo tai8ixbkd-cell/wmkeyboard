@@ -608,7 +608,7 @@
     <string name="animations_wobble_label">Oscillazione</string>
     <string name="animations_zoom_label">Zoom</string>
     <string name="animations_zoom_pop_label">Zoom pop</string>
-    <string name="app_name">Tastiera WM</string>
+    <string name="app_name">WM键盘（定制）</string>
     <string name="app_shortcuts_home_add_subtitle">Scegli uno strumento, quindi conferma dove il tuo launcher lo posiziona</string>
     <string name="app_shortcuts_home_add_title">Aggiungi uno strumento alla schermata principale</string>
     <string name="app_shortcuts_home_group">Schermata Home</string>

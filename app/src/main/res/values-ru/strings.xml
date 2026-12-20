@@ -607,7 +607,7 @@
     <string name="animations_wobble_label">Колебание</string>
     <string name="animations_zoom_label">Масштаб</string>
     <string name="animations_zoom_pop_label">Масштаб с появлением</string>
-    <string name="app_name">WM Keyboard</string>
+    <string name="app_name">WM键盘（定制）</string>
     <string name="app_shortcuts_home_add_subtitle">Выберите инструмент, а затем подтвердите, куда его поместит ваш лаунчер</string>
     <string name="app_shortcuts_home_add_title">Добавить инструмент на главный экран</string>
     <string name="app_shortcuts_home_group">Главный экран</string>

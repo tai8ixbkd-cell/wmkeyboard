@@ -154,6 +154,7 @@ class RimeComposer internal constructor(
         val consumed = ranked.consumed.getOrNull(index) ?: return
         val input = RimeKeys.translate(method, buffer)
         val menuIndex = ranked.menuIndex?.getOrNull(index) ?: return
+        if (menuIndex < 0) return // [siya-custom] date/time shortcut
         RimeRuntime.pick(schema, options(), input.input, menuIndex, inputCharsFor(input, consumed))
         last = null
     }
@@ -163,7 +164,7 @@ class RimeComposer internal constructor(
         // The region and whether its tables have landed change the text too.
         val key = "$schema|$opts|${HanVariant.region}|${HanVariant.s2t.isEmpty()}|$buffer"
         val generation = RimeRuntime.generation
-        last?.takeIf { it.key == key && it.generation == generation }?.let { return it }
+        last?.takeIf { it.key == key && it.generation == generation }?.let { return withSiyaShortcuts(it, buffer) }
         val input = RimeKeys.translate(method, buffer)
         val menu = if (input.input.isEmpty()) null else RimeRuntime.menu(schema, opts, input.input, DEPTH)
         val ranked = if (menu != null) {
@@ -185,7 +186,27 @@ class RimeComposer internal constructor(
             return Ranked("", -1, base.candidates(buffer, DEPTH), null, null)
         }
         last = ranked
-        return ranked
+        return withSiyaShortcuts(ranked, buffer)
+    }
+
+    // [siya-custom] item e: 时间 / 日期 / 星期 on the 9-key pad, behind RIME's first
+    // candidate. Not cached in [last] so the clock stays current; menuIndex -1
+    // marks them so a pick teaches RIME nothing.
+    private fun withSiyaShortcuts(ranked: Ranked, buffer: String): Ranked {
+        if (method != RimeMethod.T9_PINYIN) return ranked
+        val extra = com.wasimaster.wmkeyboard.core.input.composer.SiyaT9Shortcuts.expand(buffer)
+        if (extra.isEmpty() || ranked.consumed == null) return ranked
+        val at = minOf(1, ranked.texts.size)
+        val n = extra.size
+        fun ints(a: IntArray, fill: Int) = IntArray(a.size + n) { i -> if (i < at) a[i] else if (i < at + n) fill else a[i - n] }
+        return Ranked(
+            ranked.key,
+            ranked.generation,
+            ranked.texts.take(at) + extra + ranked.texts.drop(at),
+            ints(ranked.consumed, buffer.length),
+            ranked.comments?.let { it.take(at) + List(n) { "" } + it.drop(at) },
+            ranked.menuIndex?.let { ints(it, -1) },
+        )
     }
 
     /**

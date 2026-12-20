@@ -36559,7 +36559,19 @@ private fun Modifier.pointerInputKey(
                     val holdRepeatsSpace = spaceShortSwipe == SpaceSwipeAction.NONE &&
                         spaceLongSwipe == SpaceSwipeAction.NONE && key.holdRepeats()
                     var spaceRepeated = false
-                    val holdJob = if (holdOpensAlternates || holdOpensSwitcher || holdOpensKeyboards) {
+                    // [siya-custom] item f: a still hold on the space bar talks.
+                    var siyaTalking = false
+                    val holdJob = if (SiyaSpaceTalk.enabled && !holdOpensAlternates) {
+                        scope.launch {
+                            delay(spaceHoldMs.toLong())
+                            if (action == null && !hidden && !flicked) {
+                                siyaTalking = true
+                                hidden = true
+                                if (hapticOnLongPress) onKeyPress()
+                                SiyaSpaceTalk.start()
+                            }
+                        }
+                    } else if (holdOpensAlternates || holdOpensSwitcher || holdOpensKeyboards) {
                         scope.launch {
                             delay(holdDelayMs.toLong())
                             if (action == null) {
@@ -36696,7 +36708,8 @@ private fun Modifier.pointerInputKey(
                         }
                         // The keyboard list is up: nothing left for this finger to do.
                         // Nor once a bound action waits for the lift.
-                        if (keyboardsOpened || pendingPress != null) {
+                        // [siya-custom] Nor while the hold is talking.
+                        if (keyboardsOpened || pendingPress != null || siyaTalking) {
                             change.consume()
                             continue
                         }
@@ -37226,6 +37239,11 @@ private fun Modifier.pointerInputKey(
                         }
                     }
                     holdJob?.cancel()
+                    // [siya-custom] item f: letting go ends the dictation and commits it.
+                    if (siyaTalking) {
+                        siyaTalking = false
+                        SiyaSpaceTalk.stop()
+                    }
                     armRepeat?.cancel()
                     if (flicked) setFlickDirection(null)
                     if (caretDragOpen) {
@@ -37304,6 +37322,8 @@ private fun Modifier.pointerInputKey(
                     }
                 }
             } finally {
+                // [siya-custom] item f: a cancelled hold still ends its dictation (no-op otherwise).
+                SiyaSpaceTalk.stop()
                 if (caretDragOpen) onCaretDrag(false)
                 spaceTouchpad?.active = false
                 // A no-op after a lift; after a cancel, the press that never saw one (#665).

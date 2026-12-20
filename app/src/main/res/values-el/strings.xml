@@ -608,7 +608,7 @@
     <string name="animations_wobble_label">Ταλάντευση</string>
     <string name="animations_zoom_label">Ζουμ</string>
     <string name="animations_zoom_pop_label">Εμφάνιση με ζουμ</string>
-    <string name="app_name">Πληκτρολόγιο WM</string>
+    <string name="app_name">WM键盘（定制）</string>
     <string name="app_shortcuts_home_add_subtitle">Επιλέξτε ένα εργαλείο και, στη συνέχεια, επιβεβαιώστε πού το τοποθετεί ο εκκινητής σας</string>
     <string name="app_shortcuts_home_add_title">Προσθήκη εργαλείου στην αρχική οθόνη</string>
     <string name="app_shortcuts_home_group">Αρχική οθόνη</string>

@@ -396,7 +396,8 @@ data class AutoThemeSettings(
  * `settings.popup.enabled` etc.
  */
 data class KeyPopupSettings(
-    val enabled: Boolean = true,
+    // [siya-custom] item d: key-press bubbles off by default.
+    val enabled: Boolean = false,
     /**
      * How long the bubble lingers *after* release, so a fast tap still leaves
      * a readable bubble instead of a single-frame flash. This is a comfort
@@ -6391,7 +6392,9 @@ data class AiSettings(
     // below are what the client reads: the repository writes the row in use
     // into them on every read (withProviderChoices), and the stored values
     // are only read to work out the list for a user who has not edited it.
-    val provider: AiProvider = AiProvider.ANTHROPIC,
+    // [siya-custom] item i: prefilled with Alibaba Qwen (DashScope, OpenAI-compatible);
+    // no key is shipped, so every AI feature stays off until one is entered.
+    val provider: AiProvider = AiProvider.OPENAI_COMPATIBLE,
     /**
      * The AI list's row in use, by `ProviderEntry.key`: picked on the AI
      * panel or the AI page. Blank, or a row since removed, falls back to the
@@ -6452,9 +6455,9 @@ data class AiSettings(
      * version segment: the client adds `/chat/completions`. The key is optional,
      * because a gateway on the user's own network often wants none.
      */
-    val compatibleUrl: String = "",
+    val compatibleUrl: String = "https://dashscope.aliyuncs.com/compatible-mode/v1", // [siya-custom] item i
     val compatibleKey: String = "",
-    val compatibleModel: String = "",
+    val compatibleModel: String = "qwen-plus", // [siya-custom] item i (qwen-turbo is the cheaper choice)
     /**
      * The OpenAI-compatible server's chat route when it is not
      * `/chat/completions` (#388). Set only from the AI list's row in use, by
@@ -7705,13 +7708,15 @@ data class CjkSettings(
      * default: RIME needs a library and schema packs downloaded and compiled,
      * and the built-in engine needs only its dictionary.
      */
-    val rimeLanguages: Set<String> = emptySet(),
+    // [siya-custom] item d: Chinese converts on RIME (雾凇拼音, bundled) by default.
+    val rimeLanguages: Set<String> = setOf("zh"),
     /**
      * The RIME schema each typing method uses, by `RimeMethod` name
      * (`PINYIN` to `rime_ice`). A method with no entry, or whose schema is not
      * compiled, takes the first installed pack that offers one.
      */
-    val rimeSchemas: Map<String, String> = emptyMap(),
+    // [siya-custom] item d: Rime Ice for full pinyin and its t9 schema for the 9-key pad.
+    val rimeSchemas: Map<String, String> = mapOf("PINYIN" to "rime_ice", "T9_PINYIN" to "t9"),
     /**
      * Whether Japanese converts on Google's Mozc engine instead of the
      * built-in one. Off by default: Mozc needs its library and its own
@@ -29441,7 +29446,7 @@ class SettingsRepository(private val context: Context) {
 
     /** Whether [languageId]'s conversion runs on RIME rather than the built-in engine. */
     suspend fun setRimeLanguage(languageId: String, value: Boolean) = editPrefs { p ->
-        val current = p[RIME_LANGUAGES] ?: emptySet()
+        val current = p[RIME_LANGUAGES] ?: storedDefaults.cjk.rimeLanguages // [siya-custom]
         p[RIME_LANGUAGES] = if (value) current + languageId else current - languageId
     }
 

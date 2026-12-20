@@ -607,7 +607,7 @@
     <string name="animations_wobble_label">Chwianie</string>
     <string name="animations_zoom_label">Powiększenie</string>
     <string name="animations_zoom_pop_label">Wyskakujące powiększenie</string>
-    <string name="app_name">Klawiatura WM</string>
+    <string name="app_name">WM键盘（定制）</string>
     <string name="app_shortcuts_home_add_subtitle">Wybierz narzędzie, a następnie potwierdź, gdzie umieści je program uruchamiający</string>
     <string name="app_shortcuts_home_add_title">Dodaj narzędzie do ekranu głównego</string>
     <string name="app_shortcuts_home_group">Ekran główny</string>

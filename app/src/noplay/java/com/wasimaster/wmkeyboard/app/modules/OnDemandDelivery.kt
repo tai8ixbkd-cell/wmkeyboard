@@ -25,6 +25,8 @@ import com.wasimaster.wmkeyboard.core.transliteration.NativeLinker
  */
 fun installOnDemandDelivery(app: Application) {
     NativeDelivery.install(app, needOptIn = BuildConfig.ENABLE_FDROID, dlopen = NativeLinker::dlopen)
+    // [siya-custom] item d: librime and the Rime Ice pack ship in the APK.
+    com.wasimaster.wmkeyboard.app.siya.SiyaBundledSeeds.seed(app)
     if (!BuildConfig.GOOGLE_SDKS) {
         for (name in FeatureModules.googleRuntimes) FeatureModules.set(name, NotInBuild)
     }

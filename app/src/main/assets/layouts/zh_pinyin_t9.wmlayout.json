@@ -1,139 +1,228 @@
 {
-  "format": "wmkeyboard-layout",
+ "format": "wmkeyboard-layout",
+ "version": 1,
+ "layout": {
+  "id": "asset_zh_pinyin_t9",
+  "name": "中文 九宫格拼音 (定制)",
+  "langId": "zh",
+  "composer": "T9_PINYIN",
   "version": 1,
-  "layout": {
-    "id": "asset_zh_pinyin_t9",
-    "name": "中文 九宫格拼音 (Chinese T9 Pinyin)",
-    "langId": "zh",
-    "composer": "T9_PINYIN",
-    "version": 1,
-    "layers": {
-      "letters": {
-        "rows": [
-          [
-            {
-              "label": "拼音",
-              "action": {
-                "type": "reading_column"
-              },
-              "rowSpan": 3,
-              "longPress": [
-                "，",
-                "。",
-                "？",
-                "！",
-                "、",
-                "：",
-                "；",
-                "…",
-                "“",
-                "”",
-                "「",
-                "」",
-                "《",
-                "》"
-              ]
-            },
-            {
-              "label": "分词",
-              "output": "'"
-            },
-            {
-              "label": "ABC",
-              "output": "2"
-            },
-            {
-              "label": "DEF",
-              "output": "3"
-            },
-            {
-              "label": "⌫",
-              "action": {
-                "type": "delete"
-              }
-            }
-          ],
-          [
-            {
-              "label": "GHI",
-              "output": "4"
-            },
-            {
-              "label": "JKL",
-              "output": "5"
-            },
-            {
-              "label": "MNO",
-              "output": "6"
-            },
-            {
-              "label": "，",
-              "longPress": [
-                "！",
-                "？",
-                "、",
-                "“",
-                "”",
-                "「",
-                "」",
-                "《",
-                "》"
-              ],
-              "role": "Comma"
-            }
-          ],
-          [
-            {
-              "label": "PQRS",
-              "output": "7"
-            },
-            {
-              "label": "TUV",
-              "output": "8"
-            },
-            {
-              "label": "WXYZ",
-              "output": "9"
-            },
-            {
-              "label": "。",
-              "longPress": [
-                "…",
-                "：",
-                "；"
-              ],
-              "role": "Period"
-            }
-          ],
-          [
-            {
-              "label": "?123",
-              "action": {
-                "type": "symbols"
-              }
-            },
-            {
-              "label": "🌐",
-              "action": {
-                "type": "language_switch"
-              }
-            },
-            {
-              "label": " ",
-              "action": {
-                "type": "space"
-              },
-              "width": 2
-            },
-            {
-              "label": "⏎",
-              "action": {
-                "type": "enter"
-              }
-            }
-          ]
-        ]
+  "layers": {
+   "letters": {
+    "rows": [
+     [
+      {
+       "label": "拼音",
+       "action": {
+        "type": "reading_column"
+       },
+       "rowSpan": 3,
+       "longPress": [
+        "，",
+        "。",
+        "？",
+        "！",
+        "、",
+        "：",
+        "；",
+        "…",
+        "“",
+        "”",
+        "「",
+        "」",
+        "《",
+        "》"
+       ]
+      },
+      {
+       "label": "分词",
+       "output": "'",
+       "hint": "1",
+       "longPress": [
+        "1"
+       ]
+      },
+      {
+       "label": "ABC",
+       "output": "2",
+       "hint": "2",
+       "longPress": [
+        "2"
+       ],
+       "flick": {
+        "left": "a",
+        "up": "b",
+        "right": "c"
+       }
+      },
+      {
+       "label": "DEF",
+       "output": "3",
+       "hint": "3",
+       "longPress": [
+        "3"
+       ],
+       "flick": {
+        "left": "d",
+        "up": "e",
+        "right": "f"
+       }
+      },
+      {
+       "label": "⌫",
+       "action": {
+        "type": "delete"
+       }
       }
-    }
+     ],
+     [
+      {
+       "label": "GHI",
+       "output": "4",
+       "hint": "4",
+       "longPress": [
+        "4"
+       ],
+       "flick": {
+        "left": "g",
+        "up": "h",
+        "right": "i"
+       }
+      },
+      {
+       "label": "JKL",
+       "output": "5",
+       "hint": "5",
+       "longPress": [
+        "5"
+       ],
+       "flick": {
+        "left": "j",
+        "up": "k",
+        "right": "l"
+       }
+      },
+      {
+       "label": "MNO",
+       "output": "6",
+       "hint": "6",
+       "longPress": [
+        "6"
+       ],
+       "flick": {
+        "left": "m",
+        "up": "n",
+        "right": "o"
+       }
+      },
+      {
+       "label": "，",
+       "longPress": [
+        "！",
+        "？",
+        "、",
+        "“",
+        "”",
+        "「",
+        "」",
+        "《",
+        "》"
+       ],
+       "role": "Comma"
+      }
+     ],
+     [
+      {
+       "label": "PQRS",
+       "output": "7",
+       "hint": "7",
+       "longPress": [
+        "7"
+       ],
+       "flick": {
+        "left": "p",
+        "up": "q",
+        "right": "r",
+        "down": "s"
+       }
+      },
+      {
+       "label": "TUV",
+       "output": "8",
+       "hint": "8",
+       "longPress": [
+        "8"
+       ],
+       "flick": {
+        "left": "t",
+        "up": "u",
+        "right": "v"
+       }
+      },
+      {
+       "label": "WXYZ",
+       "output": "9",
+       "hint": "9",
+       "longPress": [
+        "9"
+       ],
+       "flick": {
+        "left": "w",
+        "up": "x",
+        "right": "y",
+        "down": "z"
+       }
+      },
+      {
+       "label": "。",
+       "longPress": [
+        "…",
+        "：",
+        "；"
+       ],
+       "role": "Period"
+      }
+     ],
+     [
+      {
+       "label": "中/En",
+       "action": {
+        "type": "language_switch"
+       },
+       "width": 0.85
+      },
+      {
+       "label": "符",
+       "action": {
+        "type": "symbols"
+       },
+       "width": 0.8
+      },
+      {
+       "label": "123",
+       "action": {
+        "type": "numpad"
+       },
+       "width": 0.8
+      },
+      {
+       "label": " ",
+       "action": {
+        "type": "space"
+       },
+       "width": 1.75
+      },
+      {
+       "label": "⏎",
+       "action": {
+        "type": "enter"
+       },
+       "width": 0.8
+      }
+     ]
+    ],
+    "bottomRowAsLaidOut": true
+   }
   }
+ }
 }

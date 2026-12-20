@@ -609,7 +609,7 @@
     <string name="animations_wobble_label">Kolísanie</string>
     <string name="animations_zoom_label">Priblíženie</string>
     <string name="animations_zoom_pop_label">Vyskakovacie priblíženie</string>
-    <string name="app_name">WM Klávesnica</string>
+    <string name="app_name">WM键盘（定制）</string>
     <string name="app_shortcuts_home_add_subtitle">Vyberte nástroj a potom potvrďte, kam ho umiestni váš spúšťač</string>
     <string name="app_shortcuts_home_add_title">Pridať nástroj na domovskú obrazovku</string>
     <string name="app_shortcuts_home_group">Domovská obrazovka</string>

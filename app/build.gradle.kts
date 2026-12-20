@@ -300,7 +300,8 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.wasimaster.wmkeyboard"
+        // [siya-custom] its own id, so it installs beside the official app.
+        applicationId = "com.wasimaster.wmkeyboard.siya"
         minSdk = 24
         targetSdk = 36
         // Both from gradle.properties so :core:config stamps the same numbers on

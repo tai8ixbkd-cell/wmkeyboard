@@ -608,7 +608,7 @@
     <string name="animations_wobble_label">โยกเยี่น</string>
     <string name="animations_zoom_label">ซูม</string>
     <string name="animations_zoom_pop_label">ซูมป๊อป</string>
-    <string name="app_name">WM Keyboard</string>
+    <string name="app_name">WM键盘（定制）</string>
     <string name="app_shortcuts_home_add_subtitle">เลือกเครื่องมือ จากนั้นยืนยันตำแหน่งที่ตัวเปิดแอปจะวางเครื่องมือ</string>
     <string name="app_shortcuts_home_add_title">เพิ่มเครื่องมือไปยังหน้าจอหลัก</string>
     <string name="app_shortcuts_home_group">หน้าจอหลัก</string>

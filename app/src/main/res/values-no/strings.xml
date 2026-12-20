@@ -607,7 +607,7 @@
     <string name="animations_wobble_label">Vingle</string>
     <string name="animations_zoom_label">Zoom</string>
     <string name="animations_zoom_pop_label">Zoom-sprett</string>
-    <string name="app_name">WM-tastatur</string>
+    <string name="app_name">WM键盘（定制）</string>
     <string name="app_shortcuts_home_add_subtitle">Velg et verktøy, og bekreft hvor oppstartsprogrammet plasserer det</string>
     <string name="app_shortcuts_home_add_title">Legg til et verktøy på startskjermen</string>
     <string name="app_shortcuts_home_group">Hjem-skjerm</string>

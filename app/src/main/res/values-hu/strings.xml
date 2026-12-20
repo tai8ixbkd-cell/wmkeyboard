@@ -608,7 +608,7 @@
     <string name="animations_wobble_label">Hullámzás</string>
     <string name="animations_zoom_label">Nagyítás</string>
     <string name="animations_zoom_pop_label">Nagyítás felugrással</string>
-    <string name="app_name">WM Billentyűzet</string>
+    <string name="app_name">WM键盘（定制）</string>
     <string name="app_shortcuts_home_add_subtitle">Válasszon ki egy eszközt, majd erősítse meg, hová helyezi az indító</string>
     <string name="app_shortcuts_home_add_title">Eszköz hozzáadása a kezdőképernyőhöz</string>
     <string name="app_shortcuts_home_group">Kezdőképernyő</string>

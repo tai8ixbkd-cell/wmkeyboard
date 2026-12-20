@@ -104,7 +104,7 @@ object BuiltInLayouts {
         id = QWERTY_ID,
         name = "QWERTY",
         langId = "en",
-        layers = sharedLayers + (LayoutLayer.LETTERS.key to LayerSpec(qwertyRows)),
+        layers = sharedLayers + (LayoutLayer.LETTERS.key to LayerSpec(qwertyRows, bottomRowAsLaidOut = true)),
     )
 
     /**
@@ -686,7 +686,8 @@ object BuiltInLayouts {
      * whoever types Probhat picks it from the language screen, and Avro is what
      * the rest of Bangladesh types on.
      */
-    val defaultEnabledIds: List<String> = listOf(QWERTY_ID, AVRO_ID)
+    // [siya-custom] item a: Chinese 9-key pinyin first, then English QWERTY (中/En toggles between them).
+    val defaultEnabledIds: List<String> = listOf(AssetLayouts.ZH_PINYIN_T9_ID, QWERTY_ID)
 }
 
 // ---------------------------------------------------------------------------
@@ -783,7 +784,8 @@ private val qwertyRows = listOf(
         Key("m", longPress = listOf("?")),
         Key("⌫", action = KeyAction.Delete, width = 1.5f),
     ),
-    bottomRow(),
+    // [siya-custom] item c: 🌐 , ?123 space . ⏎ (see SiyaEnglishBottomRow).
+    SiyaEnglishBottomRow.row(),
 )
 
 /** The digit or symbol that leads each QWERTY letter's hold, keyed by the letter. */

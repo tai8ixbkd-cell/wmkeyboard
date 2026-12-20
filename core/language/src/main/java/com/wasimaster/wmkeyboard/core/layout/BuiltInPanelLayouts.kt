@@ -262,7 +262,11 @@ object BuiltInPanelLayouts {
      * the bottom row split the way Gboard splits it, and that row a little
      * shorter than the rest.
      */
-    fun numpad(calculator: Boolean): PanelLayoutSpec {
+    fun numpad(calculator: Boolean): PanelLayoutSpec =
+        if (calculator) upstreamNumpad(calculator = true) else SiyaNumpad.spec()
+
+    /** The pad as upstream ships it; kept for the "Calculator-style layout" setting. */
+    fun upstreamNumpad(calculator: Boolean): PanelLayoutSpec {
         val digits = if (calculator) listOf(
             "7",
             "8",

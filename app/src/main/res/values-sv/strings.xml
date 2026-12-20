@@ -607,7 +607,7 @@
     <string name="animations_wobble_label">Vackla</string>
     <string name="animations_zoom_label">Zoom</string>
     <string name="animations_zoom_pop_label">Zoom-pop</string>
-    <string name="app_name">WM Keyboard</string>
+    <string name="app_name">WM键盘（定制）</string>
     <string name="app_shortcuts_home_add_subtitle">Välj ett verktyg och bekräfta sedan var din startskärm placerar det</string>
     <string name="app_shortcuts_home_add_title">Lägg till ett verktyg på hemskärmen</string>
     <string name="app_shortcuts_home_group">Startsida</string>

@@ -604,7 +604,7 @@
     <string name="animations_wobble_label">Vagga</string>
     <string name="animations_zoom_label">Aðdráttur</string>
     <string name="animations_zoom_pop_label">Aðdráttarsprettur</string>
-    <string name="app_name">WM lyklaborð</string>
+    <string name="app_name">WM键盘（定制）</string>
     <string name="app_shortcuts_home_add_subtitle">Veldu tól og staðfestu síðan hvar ræsiforritið þitt setur það</string>
     <string name="app_shortcuts_home_add_title">Bæta tóli við heimaskjáinn</string>
     <string name="app_shortcuts_home_group">Heimaskjár</string>

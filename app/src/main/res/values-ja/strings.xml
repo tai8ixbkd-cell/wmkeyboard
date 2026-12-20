@@ -608,7 +608,7 @@
     <string name="animations_wobble_label">揺れ</string>
     <string name="animations_zoom_label">ズーム</string>
     <string name="animations_zoom_pop_label">ズームポップ</string>
-    <string name="app_name">WM Keyboard</string>
+    <string name="app_name">WM键盘（定制）</string>
     <string name="app_shortcuts_home_add_subtitle">ツールを選択し、ランチャーに配置する場所を確認します</string>
     <string name="app_shortcuts_home_add_title">ホーム画面にツールを追加</string>
     <string name="app_shortcuts_home_group">ホーム画面</string>

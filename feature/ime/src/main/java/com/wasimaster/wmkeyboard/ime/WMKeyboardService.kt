@@ -6064,6 +6064,9 @@ open class WMKeyboardService : InputMethodService() {
 
     override fun onCreate() {
         super.onCreate()
+        // [siya-custom] item f: the space bar's hold talks through this service's voice engine.
+        com.wasimaster.wmkeyboard.ime.ui.SiyaSpaceTalk.onStart = { mainHandlerPost { siyaSpaceTalkStart() } }
+        com.wasimaster.wmkeyboard.ime.ui.SiyaSpaceTalk.onStop = { mainHandlerPost { siyaSpaceTalkEnd() } }
         com.wasimaster.wmkeyboard.ime.files.FilePicks.panel = ::openFilePick
         com.wasimaster.wmkeyboard.ime.files.FilePicks.panelReady = ::filePanelReady
         // Where a message without the app's icon is drawn (#1735).
@@ -15976,8 +15979,20 @@ open class WMKeyboardService : InputMethodService() {
         // The pad's own keys send the same digit under ABC or ㄅㄉㄚ, and the
         // composer reads every digit as a letter group, so only the cap tells
         // the two apart.
+        // [siya-custom] item b: RIME's 9-key pad wraps the built-in one, so the
+        // test looks through the wrapper; and on the number pad a digit that
+        // arrives while a 9-key reading is open goes on with that reading
+        // (6 6 reads as "mo" under Rime Ice's t9), where an idle pad types the
+        // digit itself.
+        val t9Composer = _uiState.value.composer.let {
+            (if (it is com.wasimaster.wmkeyboard.core.input.rime.RimeComposer) it.base else it).let { b ->
+                b === T9PinyinComposer || b === T9ZhuyinComposer
+            }
+        }
+        val readingOnNumpad = _uiState.value.panel == PanelMode.NUMPAD && composing.isNotEmpty() &&
+            output.length == 1 && output[0] in '2'..'9'
         literalDigitKey = output.length == 1 && output[0] in '0'..'9' && key.label == output &&
-            (_uiState.value.composer === T9PinyinComposer || _uiState.value.composer === T9ZhuyinComposer)
+            t9Composer && !readingOnNumpad
         // No space armed for this key (#863) is spent by it.
         unspacedKey = _uiState.value.noSpaceArmed
         if (unspacedKey) setNoSpaceArmed(false)
@@ -46964,6 +46979,42 @@ open class WMKeyboardService : InputMethodService() {
                 startVoice()
             }
         }
+    }
+
+    // ---- [siya-custom] item f: hold the space bar to talk ----
+
+    private val siyaMainHandler = android.os.Handler(android.os.Looper.getMainLooper())
+    private fun mainHandlerPost(block: () -> Unit) {
+        if (android.os.Looper.myLooper() == android.os.Looper.getMainLooper()) block() else siyaMainHandler.post(block)
+    }
+
+    /** True while a space-bar hold owns the dictation it started. */
+    private var siyaSpaceTalking = false
+
+    /**
+     * The space bar was held still past the hold delay: dictate over the keys
+     * (the voice strip, so the board and the finger on it stay put) with the
+     * engine the voice settings pick. [siyaSpaceTalkEnd] on release finishes the
+     * phrase, commits it, and puts the strip away.
+     */
+    fun siyaSpaceTalkStart() {
+        val state = _uiState.value
+        if (siyaSpaceTalking || state.secureField || !state.settings.voiceBar.enabled) return
+        if (voiceActive()) return
+        siyaSpaceTalking = true
+        vibrate()
+        if (!state.voice.strip) {
+            _uiState.update { it.copy(voice = it.voice.copy(strip = true, controlsOpen = false)) }
+        }
+        noteVoiceHeard()
+        startVoice()
+    }
+
+    /** The finger left the space bar: the phrase so far is the result, then the strip goes. */
+    fun siyaSpaceTalkEnd() {
+        if (!siyaSpaceTalking) return
+        siyaSpaceTalking = false
+        if (!endVoiceFromTool()) closeVoiceStrip()
     }
 
     /** The user is done talking: what was heard so far becomes the result. */

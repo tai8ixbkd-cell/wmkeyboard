@@ -608,7 +608,7 @@
     <string name="animations_wobble_label">Oscillation</string>
     <string name="animations_zoom_label">Zoom</string>
     <string name="animations_zoom_pop_label">Zoom pop</string>
-    <string name="app_name">Clavier WM</string>
+    <string name="app_name">WM键盘（定制）</string>
     <string name="app_shortcuts_home_add_subtitle">Choisissez un outil, puis confirmez l\'emplacement où votre lanceur l\'ajoute</string>
     <string name="app_shortcuts_home_add_title">Ajouter un outil au ecran d\'accueil</string>
     <string name="app_shortcuts_home_group">Écran d\'accueil</string>

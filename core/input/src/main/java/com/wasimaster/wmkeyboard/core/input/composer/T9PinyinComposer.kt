@@ -153,6 +153,7 @@ object T9PinyinComposer : Composer {
 
     override fun learnChoice(buffer: String, index: Int) {
         val cand = ranked(buffer).getOrNull(index) ?: return
+        if (cand.reading.isEmpty()) return // [siya-custom] a date/time shortcut teaches nothing
         // A word of the user's own dictionary goes when it leaves that.
         if (!PinyinPersonalWords.holds(cand.source)) CjkLearning.learn(NAMESPACE, cand.reading, cand.text)
     }
@@ -161,6 +162,7 @@ object T9PinyinComposer : Composer {
 
     override fun adjustChoice(buffer: String, index: Int, adjustment: CandidateAdjustment) {
         val cand = ranked(buffer).getOrNull(index) ?: return
+        if (cand.reading.isEmpty()) return // [siya-custom] date/time shortcut
         // Answers are kept by the text shown, except one that raises a word
         // of the user's own dictionary, which the decoder knows as [Cand.source].
         val personal = adjustment == CandidateAdjustment.PROMOTE && PinyinPersonalWords.holds(cand.source)
@@ -255,7 +257,12 @@ object T9PinyinComposer : Composer {
      */
     private fun ranked(buffer: String): List<Cand> {
         if (buffer.isEmpty()) return emptyList()
-        return cache.get(buffer) { rank(buffer) }
+        val base = cache.get(buffer) { rank(buffer) }
+        // [siya-custom] item e: 时间 / 日期 / 星期 offer the time, date and weekday.
+        val extra = SiyaT9Shortcuts.expand(buffer)
+        if (extra.isEmpty()) return base
+        val at = minOf(1, base.size)
+        return base.take(at) + extra.map { Cand(it, buffer.length, "", it) } + base.drop(at)
     }
 
     private fun rank(buffer: String): List<Cand> {

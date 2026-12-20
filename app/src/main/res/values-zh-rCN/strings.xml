@@ -608,7 +608,7 @@
     <string name="animations_wobble_label">晃动</string>
     <string name="animations_zoom_label">缩放</string>
     <string name="animations_zoom_pop_label">缩放弹出</string>
-    <string name="app_name">WM 键盘</string>
+    <string name="app_name">WM键盘（定制）</string>
     <string name="app_shortcuts_home_add_subtitle">选择一个工具，然后确认你的启动器将其放置的位置</string>
     <string name="app_shortcuts_home_add_title">将工具添加至主屏幕</string>
     <string name="app_shortcuts_home_group">主屏幕</string>

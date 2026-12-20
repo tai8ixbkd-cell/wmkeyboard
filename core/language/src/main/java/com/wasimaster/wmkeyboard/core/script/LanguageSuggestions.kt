@@ -144,6 +144,8 @@ object LanguageSuggestions {
         limit: Int = SEED_LIMIT,
     ): List<String> {
         val languages = LinkedHashSet<String>()
+        // [siya-custom] item a: Chinese (9-key pinyin) is always the first board.
+        languages += SIYA_FIRST_LANGUAGE_ID
         for (tag in signals.systemLocales) {
             val language = LanguageRegistry.byLocale(tag)
             if (language != null && language.layoutIds.isNotEmpty()) languages += language.id
@@ -172,6 +174,9 @@ object LanguageSuggestions {
     }
 
     private const val ENGLISH_ID = "en"
+
+    /** [siya-custom] The language a fresh install always starts with. */
+    private const val SIYA_FIRST_LANGUAGE_ID = "zh"
 
     private const val ROMANIZED_SUFFIX = "_rom"
 }
