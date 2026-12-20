@@ -1,0 +1,206 @@
+<raw>
+<plurals name="about_app_language_english_only">
+        <item quantity="one">此下载版本的应用仅包含英语。按此获取包含另外 %1$d 种语言的版本</item>
+        <item quantity="other">此下载版本的应用仅包含英语。按此获取包含另外 %1$d 种语言的版本</item>
+    </plurals>
+<plurals name="about_all_languages_dialog_body">
+        <item quantity="one">应用会从 GitHub 下载包含另外 %1$d 种语言的 WM 键盘版本。这是同一个应用，因此会覆盖安装在当前版本之上，并保留您的设置、词语和主题。下载完成后，按“安装”。应用和键盘随后会重启一次。</item>
+        <item quantity="other">应用会从 GitHub 下载包含另外 %1$d 种语言的 WM 键盘版本。这是同一个应用，因此会覆盖安装在当前版本之上，并保留您的设置、词语和主题。下载完成后，按“安装”。应用和键盘随后会重启一次。</item>
+    </plurals>
+<string-array name="settings_assistant_faq">
+        <item>我总是误触长按</item>
+        <item>让键盘安静一点</item>
+        <item>怎么开启滑行输入？</item>
+        <item>关闭按键振动</item>
+        <item>让振动更强一些</item>
+        <item>在顶部添加数字行</item>
+        <item>把键盘调高一点</item>
+        <item>把按键调小一点</item>
+        <item>单手使用键盘</item>
+        <item>自动更正总是改掉我的词</item>
+        <item>不要自动大写首字母</item>
+        <item>选择建议后不要自动加空格</item>
+        <item>输入时显示更多建议</item>
+        <item>关闭词语建议</item>
+        <item>不切换也能输入两种语言</item>
+        <item>添加另一种语言</item>
+        <item>怎么快速切换语言？</item>
+        <item>隐藏地球键</item>
+        <item>用空格键移动光标</item>
+        <item>更快地删除整个单词</item>
+        <item>添加方向键</item>
+        <item>把按下的键放大显示</item>
+        <item>关闭按键弹出提示</item>
+        <item>制作深色主题</item>
+        <item>用我自己的照片做背景</item>
+        <item>更改按键上的字体</item>
+        <item>让按键变成圆角</item>
+        <item>让键盘配色跟随壁纸</item>
+        <item>把复制的内容保存在剪贴板历史中</item>
+        <item>清空剪贴板历史</item>
+        <item>不让键盘学习我输入的内容</item>
+        <item>私密输入，不保存任何内容</item>
+        <item>把一个词加入我的词典</item>
+        <item>删除一个总被推荐的词</item>
+        <item>导入词典文件</item>
+        <item>设置语音输入</item>
+        <item>让语音输入离线可用</item>
+        <item>设置可展开的文字快捷短语</item>
+        <item>表情设置在哪里？</item>
+        <item>输入时显示表情建议</item>
+        <item>添加颜文字</item>
+        <item>使用我自己的贴纸包</item>
+        <item>翻译我输入的内容</item>
+        <item>设置 AI 服务商</item>
+        <item>让 AI 改写我的消息</item>
+        <item>用指纹锁定设置</item>
+        <item>备份我的设置</item>
+        <item>把设置迁移到新手机</item>
+        <item>我打字有多快？</item>
+        <item>关闭输入统计</item>
+        <item>少用移动数据</item>
+        <item>让键盘悬浮</item>
+        <item>为实体键盘设置键盘</item>
+        <item>更改工具栏显示的内容</item>
+        <item>向工具栏添加工具</item>
+        <item>在某个应用中使用不同的设置</item>
+        <item>让键盘更容易看清</item>
+        <item>让它更好地配合 TalkBack</item>
+        <item>在空格键上显示我的打字速度</item>
+        <item>开启双拇指滑行输入</item>
+        <item>让长按菜单更快出现</item>
+        <item>更改按键点击音</item>
+        <item>用拼音方式输入孟加拉语</item>
+        <item>用拼音输入中文</item>
+        <item>日语使用滑动（flick）输入</item>
+        <item>手写代替打字</item>
+        <item>将某项设置恢复默认</item>
+        <item>安装插件</item>
+    </string-array>
+<plurals name="expander_search_found">
+        <item quantity="one">找到 %1$d 条短语</item>
+        <item quantity="other">找到 %1$d 条短语</item>
+    </plurals>
+<plurals name="foreign_value_minutes">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> 分钟</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> 分钟</item>
+    </plurals>
+<plurals name="foreign_value_clips">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> 条剪贴内容</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> 条剪贴内容</item>
+    </plurals>
+<plurals name="gallery_folders_hidden">
+        <item quantity="one">已隐藏 %d 个</item>
+        <item quantity="other">已隐藏 %d 个</item>
+    </plurals>
+<plurals name="rboard_pack_theme_count">
+        <item quantity="one">%1$d 个主题</item>
+        <item quantity="other">%1$d 个主题</item>
+    </plurals>
+<plurals name="languages_more_layouts_subtitle">
+        <item quantity="one">另有 %1$d 个来自 Keyman 项目的布局</item>
+        <item quantity="other">另有 %1$d 个来自 Keyman 项目的布局</item>
+    </plurals>
+<plurals name="layout_editor_broadcast_more_count">
+        <item quantity="one">另外 %1$d 个</item>
+        <item quantity="other">另外 %1$d 个</item>
+    </plurals>
+<string-array name="search_word_groups">
+        <item>haptics haptic vibration vibrate vibrations vibrator buzz rumble 振动 震动 触感 触觉反馈</item>
+        <item>sound sounds audio volume beep loud mute silent 声音 音效 音量 静音</item>
+        <item>press tap taps tapping click clicks touch hit 按 按下 点按 点击 触摸</item>
+        <item>colour color colours colors coloured colored 颜色 配色 色彩</item>
+        <item>dark night amoled oled 深色 暗色 夜间 黑色</item>
+        <item>light day bright 浅色 亮色 日间</item>
+        <item>background wallpaper backdrop 背景 壁纸</item>
+        <item>photo photos picture pictures image images 照片 图片 图像</item>
+        <item>font fonts typeface typefaces typography lettering 字体 字形</item>
+        <item>glide swipe swiping gesture gestures trace 滑行 滑动 手势</item>
+        <item>autocorrect autocorrection correction corrections spellcheck spelling spell typo typos mistake mistakes 自动更正 纠错 拼写 错别字</item>
+        <item>suggestion suggestions prediction predictions predictive autocomplete autocompletion candidates 建议 联想 预测 候选 候选词</item>
+        <item>emoji emojis emoticon emoticons smiley smileys 表情 表情符号 颜文字</item>
+        <item>clipboard clip clips copy paste 剪贴板 剪贴 复制 粘贴</item>
+        <item>snippet snippets shortcut shortcuts abbreviation abbreviations macro macros expansion phrase phrases 短语 快捷短语 缩写 宏 扩展</item>
+        <item>dictionary dictionaries wordlist wordlists lexicon vocabulary 词典 词库 词汇</item>
+        <item>language languages locale locales 语言</item>
+        <item>layout layouts keymap keymaps qwerty azerty dvorak colemak 布局 键盘布局 九键 全键盘</item>
+        <item>number numbers numeric numeral numerals digit digits 数字 数字键盘</item>
+        <item>symbol symbols punctuation 符号 标点</item>
+        <item>incognito private privacy anonymous 无痕 隐私 私密 匿名</item>
+        <item>backup backups restore export exports import imports migrate transfer 备份 恢复 导出 导入 迁移</item>
+        <item>voice speech dictation dictate microphone mic speak spoken transcription 语音 听写 麦克风 说话 转写</item>
+        <item>accessibility talkback screenreader 无障碍 读屏 屏幕阅读器</item>
+        <item>cursor caret 光标</item>
+        <item>delete backspace erase remove 删除 退格 清除</item>
+        <item>spacebar space 空格 空格键</item>
+        <item>capitals capital capitalise capitalize uppercase caps 大写 首字母大写</item>
+        <item>popup popups bubble 弹出 弹窗 气泡</item>
+        <item>ai llm gpt chatgpt claude gemini chatbot assistant 人工智能 大模型 助手 通义 千问</item>
+        <item>otp 2fa verification 验证码 两步验证</item>
+        <item>power battery energy 电源 电池 耗电</item>
+        <item>handwriting handwrite stylus pen ink scribble 手写 手写笔</item>
+        <item>calculator calc math maths arithmetic 计算器 计算 数学</item>
+        <item>flashlight torch 手电筒</item>
+        <item>currency money exchange 货币 汇率 换算</item>
+        <item>password passwords passphrase 密码 密码短语</item>
+        <item>qr barcode 二维码 条形码 扫码</item>
+        <item>plugin plugins addon addons extension extensions 插件 附加组件 扩展</item>
+        <item>grammar proofread proofreading 语法 校对</item>
+        <item>animation animations motion transition transitions 动画 动效 过渡</item>
+        <item>radius corner corners rounded round 圆角 半径</item>
+        <item>gap gaps spacing padding margin 间距 间隔 边距</item>
+        <item>opacity transparency alpha translucent 透明度 不透明度 半透明</item>
+        <item>size sizes scale zoom 大小 尺寸 缩放</item>
+        <item>toolbar toolbox 工具栏 工具箱</item>
+        <item>sticker stickers 贴纸</item>
+        <item>gif gifs 动图</item>
+        <item>enable disable turn activate deactivate 开启 关闭 启用 停用</item>
+        <item>hide show display visibility 隐藏 显示</item>
+        <item>keyboard ime 键盘 输入法</item>
+        <item>update updates upgrade version 更新 升级 版本</item>
+        <item>search find lookup 搜索 查找 查词</item>
+        <item>translate translation translator 翻译 译文</item>
+        <item>notification notifications 通知</item>
+        <item>contact contacts addressbook 联系人 通讯录</item>
+        <item>trail trace tail 轨迹 拖尾</item>
+        <item>sensitive password secret 敏感 密码 机密</item>
+        <item>offensive swear swearing swearwords curse cursing profanity profane rude vulgar 冒犯 脏话 粗口 不雅</item>
+        <item>hold long 长按 按住</item>
+    </string-array>
+<plurals name="ime_clock_days_left">
+        <item quantity="one">天后</item>
+        <item quantity="other">天后</item>
+    </plurals>
+<plurals name="ime_clock_days_ago">
+        <item quantity="one">天前</item>
+        <item quantity="other">天前</item>
+    </plurals>
+<plurals name="ime_clock_workdays">
+        <item quantity="one">%d 个工作日</item>
+        <item quantity="other">%d 个工作日</item>
+    </plurals>
+<string-array name="ime_calendar_weekday_initials">
+        <item>日</item>
+        <item>一</item>
+        <item>二</item>
+        <item>三</item>
+        <item>四</item>
+        <item>五</item>
+        <item>六</item>
+    </string-array>
+<string-array name="ime_calendar_ordinals">
+        <item>第一个</item>
+        <item>第二个</item>
+        <item>第三个</item>
+        <item>第四个</item>
+        <item>第五个</item>
+    </string-array>
+<plurals name="ime_floating_button_hidden_seconds_toast">
+        <item quantity="one">悬浮按钮已隐藏 %1$d 秒</item>
+        <item quantity="other">悬浮按钮已隐藏 %1$d 秒</item>
+    </plurals>
+<plurals name="ime_floating_button_hidden_minutes_toast">
+        <item quantity="one">悬浮按钮已隐藏 %1$d 分钟</item>
+        <item quantity="other">悬浮按钮已隐藏 %1$d 分钟</item>
+    </plurals>
+</raw>

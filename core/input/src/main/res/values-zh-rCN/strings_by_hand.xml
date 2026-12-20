@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Translations a person wrote or checked. tools/i18n/pull-play-translations.py
+     never writes these keys into strings.xml beside this file, so a Play pull
+     keeps them. A key here must not also be in that strings.xml: a resource
+     declared twice fails the build. -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- [siya-custom] hand translations of strings missing from zh-rCN -->
+    <string name="core_input_zinnia_pack_subtitle">zinnia 的模型。zinnia 是离线手写识别器，可在 ML Kit 无法识别的情况下识别中文和日文。</string>
+    <!-- [/siya-custom] -->
+</resources>

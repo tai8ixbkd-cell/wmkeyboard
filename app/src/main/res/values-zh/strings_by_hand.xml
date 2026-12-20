@@ -1,0 +1,792 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Translations a person wrote or checked. tools/i18n/pull-play-translations.py
+     never writes these keys into strings.xml beside this file, so a Play pull
+     keeps them. A key here must not also be in that strings.xml: a resource
+     declared twice fails the build. -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- Pictures an app won't take, Clipboard > Rules and privacy (#1553). -->
+    <string name="clipboard_refused_image_paste">粘贴</string>
+    <string name="clipboard_refused_image_share">分享给应用</string>
+    <string name="clipboard_refused_image_copy">仅复制</string>
+    <string name="fonts_tool_gif_desc">搜索 GIF（KLIPY、GIPHY）并直接从键盘发送</string>
+    <string name="import_stickers_empty_subtitle">从您的照片中添加贴纸，或在键盘中长按 KLIPY 或 GIPHY 贴纸</string>
+    <string name="layout_editor_composer_khipro">Khipro Classic (ক্ষিপ্র)</string>
+    <string name="layout_extend_edge_keys_info">某些行比键盘短，例如 QWERTY 布局的 A 到 L 行。它们在左右两端有空白区域。开启此设置后，点击该区域会输入该行末尾的按键，例如点击 A 的左侧会输入 A。按键的大小或位置不会改变。只有可点击的区域变大了。</string>
+    <string name="search_kw_translate_server">openai 兼容 自托管 托管 本地 llm ai 模型 ollama llama studio vllm localai 聊天补全 mozhi simplytranslate lingva translite libretranslate</string>
+    <string name="spell_checker_name">WM 键盘</string>
+    <string name="tooldetail_media_klipy_label">KLIPY API 密钥</string>
+    <!-- [siya-custom] hand translations of strings missing from zh-rCN -->
+    <string name="googlehome_module_title">Google Home</string>
+    <string name="passthrough_service_summary">让 WM 键盘的手势在使用屏幕阅读器时依然可用</string>
+    <string name="passthrough_service_description">此服务让键盘手势在屏幕阅读器运行时仍然可用。这些手势包括：空格键滑动移动光标、退格键滑动删词、滑行输入和手写。\n\n此服务不读取任何内容，不接收任何无障碍事件，也看不到屏幕内容。它唯一的作用是将键盘窗口标记为让触摸直接穿透。键盘以外的每次触摸仍照常交给屏幕阅读器处理。</string>
+    <string name="system_buttons_service_label">WM 键盘系统按键</string>
+    <string name="system_buttons_service_summary">让“截屏”工具和悬浮按钮可以截屏、返回、回到主屏幕、打开最近使用的应用、应用抽屉、通知、快捷设置和电源菜单，以及锁定屏幕</string>
+    <string name="system_buttons_service_description">当您按下 WM 键盘的“截屏”工具，或设为某个 Android 系统按键的悬浮按钮操作时，此服务会替您按下该按键：截屏、返回、主屏幕、最近使用的应用、应用抽屉、通知栏、快捷设置、电源菜单或锁屏。这些就是 Android 自带导航栏、通知栏和电源键提供的那些按键。\n\n如果您打开了“在其他键盘中保留”，它还会在使用其他键盘时显示悬浮按钮，按一下即可重新切回 WM 键盘。\n\n其他任何时候此服务都不做任何事。它不读取屏幕，不监视您输入的内容，也不保存任何东西。</string>
+    <string name="touch_mouse_service_label">WM 键盘触控鼠标</string>
+    <string name="touch_mouse_service_summary">让“触控板”工具的鼠标模式能在指针位置点击、滚动和拖动</string>
+    <string name="touch_mouse_service_description">当“触控板”工具处于鼠标模式，您在上面点击、滚动或拖动时，此服务会在键盘指针所在位置触摸屏幕：点按即单击，长按即右键单击，滑动即滚动，按住即拖动。\n\n其他任何时候此服务都不做任何事。它不读取屏幕，不监视您输入的内容，也不保存任何东西。</string>
+    <string name="combined_accessibility_service_label">WM 键盘</string>
+    <string name="combined_accessibility_service_summary">在使用屏幕阅读器时保留键盘手势，并让悬浮按钮、应用启动器和“触控板”工具使用下列功能</string>
+    <string name="combined_accessibility_service_description">这一个服务承担了 WM 键盘五个独立无障碍服务的工作。每个部分只在您使用对应功能时才起作用。\n\n• 手势：在屏幕阅读器运行时，将键盘窗口标记为让触摸直接穿透。\n• 问 AI、查词和翻译屏幕：在悬浮按钮上使用时读取一次屏幕上的文字。“翻译屏幕”会把这些文字发送给您的翻译服务（手机本地的翻译服务除外）。密码框会被跳过。\n• 分屏：从应用启动器以分屏方式打开应用时，按下 Android 的分屏开关。\n• 系统按键：当您按下对应的工具或悬浮按钮操作时，按下截屏、返回、主屏幕、最近使用的应用等系统按键。\n• 触控鼠标：在鼠标模式下点击、滚动或拖动时，在“触控板”工具的指针位置触摸屏幕。\n\n其他任何时候它都不做任何事，不监视您输入的内容，也不保存任何东西。如果只想授予键盘其中部分权限，请在 WM 键盘的“隐私 › 权限”中关闭“统一无障碍入口”。</string>
+    <string name="split_screen_helper_service_label">WM 键盘分屏</string>
+    <string name="split_screen_helper_service_summary">在某些默认全屏打开应用的手机上，让应用启动器能以分屏方式打开应用</string>
+    <string name="split_screen_helper_service_description">当您从 WM 键盘的应用启动器以分屏方式打开应用，或打开一组分屏应用对时，此服务会按下 Android 的分屏开关（与“最近使用”菜单中的相同），然后应用会在空出的一半屏幕中打开。\n\n按下之前，此服务会根据屏幕上应用窗口的位置检查是否已处于分屏状态。打开应用对时，它还会仅凭应用名称等待第一个应用的窗口出现。它从不读取任何窗口中的内容。其他任何时候它都不做任何事，不监视您输入的内容，也不保存任何东西。</string>
+    <string name="screen_context_service_label">WM 键盘 AI 屏幕读取</string>
+    <string name="screen_context_service_summary">让悬浮按钮的“问 AI”、“查词”和“翻译屏幕”，以及键盘的 AI 回复和 AI 建议，在您使用时读取屏幕上的文字</string>
+    <string name="screen_context_service_description">当您按下 WM 键盘悬浮按钮上的“问 AI”时，此服务会读取一次屏幕上应用的文字，并放入新的 AI 对话中，在发送任何内容之前您都能看到。当您在悬浮按钮上使用“查词”并点按某个词时，它会读取一次您手指下方的文字，并在您的词典中查找该词。当您按下悬浮按钮上的“翻译屏幕”时，它会读取一次屏幕上的文字及其位置，WM 键盘会将这些文字发送给您在“翻译”工具中开启的服务（不会先展示给您），并把译文覆盖显示在原文上。使用设备端翻译器时，文字不会离开手机。当您在键盘上打开 AI 回复工具，或按下其中的“读取聊天”时，它会读取一次屏幕上的消息及其位置，并在面板中列出，在发送任何内容之前您都能看到。如果您打开了“将屏幕上的聊天用于 AI 建议”，它还会在您打开文本框时、发送后文本框再次变空时，以及输入期间最多每 20 秒读取一次键盘上方的消息，其中最近的几条会随每次建议请求一起发送给您的 AI 服务商。\n\n其他任何时候它都不读取任何内容。它不执行操作，不监视您输入的内容，也不保留副本。密码框中的文字会被跳过。聊天内容发往何处取决于您在 WM 键盘设置中选择的 AI 服务商；如果使用设备端模型，则内容留在手机上。</string>
+    <string name="offline_import_native_done">功能库 %1$s</string>
+    <string name="offline_import_native_label">%1$s · %2$s</string>
+    <string name="offline_import_native_archive_label">%1$s，位于 %2$s 中（导入整个文件）· %3$s</string>
+    <string name="offline_import_gesture_library_done">Google 的手势库。请在“输入 › 手势 › 滑行引擎”中选择它以使用</string>
+    <string name="app_language_pack_downloading">正在下载语言…</string>
+    <string name="app_language_pack_import">此离线版本无法下载语言。请在另一台设备上从此版本的发布页面获取 %1$s，然后在“设置 › 关于 › 存储”中导入。在此之前应用保持英文。也可以从同一发布页面安装标准版本覆盖此版本，标准版本会自行下载语言。您的设置和学习到的词语都会保留。</string>
+    <string name="app_language_pack_failed">语言未能下载，应用保持英文。请检查网络连接，然后重新选择该语言。</string>
+    <plurals name="about_app_language_english_only">
+        <item quantity="one">此下载版本的应用仅包含英语。按此获取包含另外 %1$d 种语言的版本</item>
+        <item quantity="other">此下载版本的应用仅包含英语。按此获取包含另外 %1$d 种语言的版本</item>
+    </plurals>
+    <plurals name="about_all_languages_dialog_body">
+        <item quantity="one">应用会从 GitHub 下载包含另外 %1$d 种语言的 WM 键盘版本。这是同一个应用，因此会覆盖安装在当前版本之上，并保留您的设置、词语和主题。下载完成后，按“安装”。应用和键盘随后会重启一次。</item>
+        <item quantity="other">应用会从 GitHub 下载包含另外 %1$d 种语言的 WM 键盘版本。这是同一个应用，因此会覆盖安装在当前版本之上，并保留您的设置、词语和主题。下载完成后，按“安装”。应用和键盘随后会重启一次。</item>
+    </plurals>
+    <string name="about_all_languages_download_subtitle">版本 <xliff:g id="version" example="0.5.11">%1$s</xliff:g>，<xliff:g id="size" example="48 MB">%2$s</xliff:g>，来自 GitHub</string>
+    <string name="about_all_languages_install_subtitle">应用和键盘会重启一次。您的设置会保留</string>
+    <string name="about_all_languages_retry_subtitle">按此重试</string>
+    <string name="about_bundled_kokoro_used">下载后，可为“朗读”和扬声器按钮朗读英语、西班牙语、法语、意大利语、巴西葡萄牙语和普通话</string>
+    <string name="supporters_support_title">支持 WM 键盘</string>
+    <string name="supporters_support_subtitle">在 SupportKori 上一次性或按月赞助。您的名字会加入下方名单。</string>
+    <string name="supporters_coffee_button">请喝杯咖啡</string>
+    <string name="supporters_member_button">成为月度会员</string>
+    <string name="addon_auto_refresh_info">每个存储库都会发布一份它所提供内容的列表。每次打开此页面时，键盘都会获取该列表，因此自您上次访问以来新增的主题或布局无需任何操作就会显示出来。每份列表都很小，但键盘会为您添加的每个存储库各获取一份。关闭此项后，在您按“刷新”之前不会获取任何内容。无论这两项设置如何，“刷新”总会获取，因为按下它本身就是请求。“主题”页面、“表情”页面和按键音列表也会显示附加组件。它们遵循此设置，并且仅在已保存的列表超过六小时时才获取。此设置默认开启。</string>
+    <string name="animations_speed_each_subtitle">上面所选动画的播放速度</string>
+    <string name="appearance_toolbar_hold_icons_title">长按气泡中的图标</string>
+    <string name="appearance_toolbar_hold_icons_subtitle">显示工具上长按或滑动所执行内容的图标，而不是名称</string>
+    <string name="appearance_toolbar_hold_icons_info">当工具上的长按或滑动生效时，工具上方会弹出一个气泡，告诉您松手后将执行什么。开启此项后，气泡会显示该工具或按钮的图标而不是名称，滑动时图标前会带一个箭头。打开浮动框的长按仍显示名称，因为它本身没有图标。</string>
+    <string name="ask_ai_screen_off">开启屏幕读取后，才能询问屏幕上的内容</string>
+    <string name="settings_assistant_intro">说出您希望键盘做什么，例如“我总是误触长按”或“设置一个输入代码的模式”。助手会找到相关设置、加以解释并告诉您它们在哪里。它还可以一次建议多项更改，在您按“应用”之前不会做任何更改。</string>
+    <string name="settings_assistant_change_values"><xliff:g id="from" example="300">%1$s</xliff:g> → <xliff:g id="to" example="450">%2$s</xliff:g></string>
+    <string-array name="settings_assistant_faq">
+        <item>我总是误触长按</item>
+        <item>让键盘安静一点</item>
+        <item>怎么开启滑行输入？</item>
+        <item>关闭按键振动</item>
+        <item>让振动更强一些</item>
+        <item>在顶部添加数字行</item>
+        <item>把键盘调高一点</item>
+        <item>把按键调小一点</item>
+        <item>单手使用键盘</item>
+        <item>自动更正总是改掉我的词</item>
+        <item>不要自动大写首字母</item>
+        <item>选择建议后不要自动加空格</item>
+        <item>输入时显示更多建议</item>
+        <item>关闭词语建议</item>
+        <item>不切换也能输入两种语言</item>
+        <item>添加另一种语言</item>
+        <item>怎么快速切换语言？</item>
+        <item>隐藏地球键</item>
+        <item>用空格键移动光标</item>
+        <item>更快地删除整个单词</item>
+        <item>添加方向键</item>
+        <item>把按下的键放大显示</item>
+        <item>关闭按键弹出提示</item>
+        <item>制作深色主题</item>
+        <item>用我自己的照片做背景</item>
+        <item>更改按键上的字体</item>
+        <item>让按键变成圆角</item>
+        <item>让键盘配色跟随壁纸</item>
+        <item>把复制的内容保存在剪贴板历史中</item>
+        <item>清空剪贴板历史</item>
+        <item>不让键盘学习我输入的内容</item>
+        <item>私密输入，不保存任何内容</item>
+        <item>把一个词加入我的词典</item>
+        <item>删除一个总被推荐的词</item>
+        <item>导入词典文件</item>
+        <item>设置语音输入</item>
+        <item>让语音输入离线可用</item>
+        <item>设置可展开的文字快捷短语</item>
+        <item>表情设置在哪里？</item>
+        <item>输入时显示表情建议</item>
+        <item>添加颜文字</item>
+        <item>使用我自己的贴纸包</item>
+        <item>翻译我输入的内容</item>
+        <item>设置 AI 服务商</item>
+        <item>让 AI 改写我的消息</item>
+        <item>用指纹锁定设置</item>
+        <item>备份我的设置</item>
+        <item>把设置迁移到新手机</item>
+        <item>我打字有多快？</item>
+        <item>关闭输入统计</item>
+        <item>少用移动数据</item>
+        <item>让键盘悬浮</item>
+        <item>为实体键盘设置键盘</item>
+        <item>更改工具栏显示的内容</item>
+        <item>向工具栏添加工具</item>
+        <item>在某个应用中使用不同的设置</item>
+        <item>让键盘更容易看清</item>
+        <item>让它更好地配合 TalkBack</item>
+        <item>在空格键上显示我的打字速度</item>
+        <item>开启双拇指滑行输入</item>
+        <item>让长按菜单更快出现</item>
+        <item>更改按键点击音</item>
+        <item>用拼音方式输入孟加拉语</item>
+        <item>用拼音输入中文</item>
+        <item>日语使用滑动（flick）输入</item>
+        <item>手写代替打字</item>
+        <item>将某项设置恢复默认</item>
+        <item>安装插件</item>
+    </string-array>
+    <string name="settings_assistant_cloud_notice">您的问题、最近的对话、您来自的设置页面以及它读取的设置值，都会发送给 <xliff:g id="provider" example="Claude">%1$s</xliff:g>。</string>
+    <string name="backup_word_language_info">在您输入另一种语言时，归入某一语言的词会被排除；如果是您自己添加的，则会较少被推荐。在别处输入它不会改变其归属。</string>
+    <string name="backup_export_secrets_subtitle">翻译、GIF、搜索和 AI 的密钥，备份位置及其密码和登录信息，以及您加锁的笔记</string>
+    <string name="backup_import_note">导入设置只会更改文件中列出的设置，其他设置保持不变。文件中的词典、剪贴板和短语会替换您设备上的相应内容。</string>
+    <string name="backup_export_done_without_locations">已导出备份。备份中不包含您的备份位置，因为其中存有密码和登录信息。如需一并带走，请在“导出内容”下打开“包含 API 密钥”，然后重新导出。</string>
+    <string name="backup_frequent_contents_title">频繁备份包含的内容</string>
+    <string name="backup_auto_webdav_needs_https">此地址不是 https。应用每次上传都会发送您的用户名和密码，而在普通 http 地址上，网络中的任何人都能读取它们，因此应用不会使用此地址。您 Tailscale 网络中的地址和本机上的地址除外。在您自己的服务器上，请使用 https。服务器自签名的证书即可：应用会显示该证书，由您选择是否信任。</string>
+    <string name="backup_hub_sync_on">同步已开启</string>
+    <string name="backup_smb_share_hint">只填共享名称。例如 \\\\nas\\backups，请输入 backups。</string>
+    <string name="backup_nas_two_step_sign_in">使用验证码登录</string>
+    <string name="tooldetail_browser_results_incognito_title">在无痕标签页中打开</string>
+    <string name="tooldetail_browser_results_incognito_subtitle">网页搜索结果会在不保留任何页面数据的标签页中打开</string>
+    <string name="tooldetail_browser_results_incognito_info">该页面不会加入历史记录，其标签页之后不会被重新打开，最后一个无痕标签页关闭时其 Cookie 会被删除。无痕标签页需要 2023 年或更新的 Android System WebView；版本较旧时结果不会在此打开，浏览器会说明原因。</string>
+    <string name="tooldetail_browser_hide_bars_title">滚动时隐藏栏</string>
+    <string name="tooldetail_browser_hide_bars_subtitle">页面向下滚动时地址栏和底栏会收起，向上滚动时重新出现</string>
+    <string name="tooldetail_browser_hide_bars_info">阅读时让页面占满整个面板。稍微向上滚动或回到页面顶部，两个栏就会重新出现。在您输入、查看标签页或页内查找时它们会保持显示。</string>
+    <string name="clipboard_history_group">历史记录</string>
+    <string name="clipboard_suggest_group">来自剪贴内容的建议</string>
+    <string name="clipboard_image_view_button_title">图片上的查看按钮</string>
+    <string name="clipboard_image_view_button_subtitle">每张图片卡片上的眼睛图标，可全屏打开图片</string>
+    <string name="clipboard_image_view_button_info">在剪贴板的每张图片上放一个“查看”按钮（位置与“剪贴快捷按钮”在文字剪贴上的按钮相同），无需先长按即可全屏打开图片。打开后可以滑动查看其他图片。它只替换图片上的快捷按钮，文字剪贴保留原来的。此设置默认关闭。</string>
+    <string name="clipboard_collect_joiner_title">收集的复制内容之间</string>
+    <string name="clipboard_collect_joiner_subtitle">“收集到此处”向剪贴内容追加的各次复制之间插入什么</string>
+    <string name="clipboard_collect_joiner_info">长按一条文字剪贴，或长按条带上最近一次复制的标签，然后点按“收集到此处”：此后您每次复制的内容都会追加到该剪贴的末尾，而不是成为单独的剪贴。此设置决定它们之间插入什么。换行会让每次复制各占一行。空格、逗号、分号、竖线或制表符会让它们都在同一行。默认为换行。</string>
+    <string name="clipboard_collect_joiner_newline">换行</string>
+    <string name="clipboard_collect_joiner_space">空格</string>
+    <string name="clipboard_collect_joiner_comma">逗号</string>
+    <string name="clipboard_collect_joiner_semicolon">分号</string>
+    <string name="clipboard_collect_joiner_bar">竖线（ | ）</string>
+    <string name="clipboard_collect_joiner_tab">制表符</string>
+    <string name="clipboard_add_button_title">添加按钮</string>
+    <string name="clipboard_add_button_subtitle">在搜索栏旁显示一个 +，用于写入或粘贴您自己的剪贴内容</string>
+    <string name="clipboard_add_button_info">+ 会打开空白的剪贴编辑器。输入文字，或用粘贴键粘贴，按“保存”即可将其置顶加入历史记录，在您删除之前会一直保留。有多个剪贴板时，它会加入当前打开的那个。此设置默认关闭。</string>
+    <string name="clipboard_swipe_pin_info">默认情况下，向任一方向滑动都会删除剪贴内容。选择一个方向后，两个方向会执行不同操作：朝该方向滑动会置顶或取消置顶（剪贴内容会滑回原位），朝另一方向滑动则删除。可选左删右顶，或左顶右删。</string>
+    <string name="clipboard_key_row_info">粘贴链接后按回车即可打开，或粘贴更多剪贴内容并以空格或换行隔开，无需返回键盘。ABC 返回字母键盘。此行也会出现在您自定义的面板布局下方，除非该布局已有 ABC、空格或回车键。剪贴板叠放在按键上方时不显示此行。此设置默认关闭。</string>
+    <string name="clipboard_entity_icons_info">每条剪贴内容会为其中发现的每类内容显示一个小图标：链接、电话号码或验证码。图标上的数字表示数量。按图标可查看这些内容并从中选择。开启此项后，历史记录上方的标签会消失，除非您同时打开“在历史记录上方保留标签”。长按剪贴内容并按“提取”，也可从其菜单中执行相同操作。</string>
+    <string name="clipboard_screenshots_info">在剪贴板面板中，将您最近的截图与复制的文字和图片一起显示，截图后可以立即发送。</string>
+    <string name="clipboard_screenshots_text_only">已开启“仅文字”，因此不会添加截图</string>
+    <string name="clipboard_storage_permission_subtitle">打开系统设置以授予权限</string>
+    <string name="clipboard_trust_app_mark_title">遵循应用自身的标记</string>
+    <string name="clipboard_trust_app_mark_subtitle">当来源应用将复制内容标记为敏感时，将其视为敏感内容</string>
+    <string name="clipboard_trust_app_mark_info">Android 允许应用将其复制的内容标记为敏感。密码管理器会标记它们复制的密码，有些应用对普通文字也会这样做，例如从聊天中复制的消息，或通知“复制”按钮复制的验证码。开启此项后，所有被标记的复制内容都会按“敏感剪贴内容”的设置处理，因此在“从不保存”下，这样的消息永远不会进入历史记录，但应用自己的粘贴仍可使用它。关闭后会忽略此标记：只由“让键盘识别”和密码框来判断什么是敏感内容。开启那项时，生成的密码仍算作敏感内容。此设置默认开启。</string>
+    <string name="clipboard_chip_button_title">复制标签上的按钮</string>
+    <string name="clipboard_chip_button_subtitle">标签关闭叉号前的圆形按钮</string>
+    <string name="clipboard_chip_button_info">最近一次复制的标签可以在关闭叉号前带一个按钮。默认的“最近复制”会打开您最近几次复制的内容行，并且仅当条带上的“最近复制”大于 1 时才显示。“收集到此处”会把接下来的复制内容收集到这一条中，收集期间会变为“停止收集”。“删除”会从历史记录中删除该复制内容，条带上会显示几秒钟的“撤销”。“置顶”会置顶或取消置顶。“无”则让标签只保留关闭叉号。</string>
+    <string name="clipboard_chip_button_recent">最近复制</string>
+    <string name="clipboard_chip_button_collect">收集到此处</string>
+    <string name="clipboard_chip_button_delete">删除</string>
+    <string name="clipboard_chip_button_pin">置顶</string>
+    <string name="clipboard_chip_button_none">无</string>
+    <string name="clipboard_chip_hold_title">长按复制标签时的按钮</string>
+    <string name="clipboard_chip_hold_subtitle">长按复制标签时提供的选项</string>
+    <string name="clipboard_chip_hold_info">长按最近一次复制的标签，它会变成针对该复制内容的一行按钮，还有一个叉号可以恢复标签。勾选您想要的按钮。默认勾选“删除”和“收集到此处”。全部取消勾选后，长按标签将不起作用。</string>
+    <string name="clipboard_chip_hold_labels_title">长按标签按钮上的文字</string>
+    <string name="clipboard_chip_hold_labels_subtitle">在每个按钮的图标旁显示其名称</string>
+    <string name="clipboard_chip_hold_labels_info">关闭此项后，长按复制标签时的按钮只显示图标，可以容纳更多按钮且不会被截断。长按按钮仍会向屏幕阅读器说明其用途。此设置默认开启。</string>
+    <string name="clipboard_extra_trackers_body">要从链接中移除的查询参数名称，在内置列表之外额外添加，每行一个。名称以 * 结尾会移除所有以它开头的参数，例如 abc_*。若要在某些网站上保留某个名称，请在其后写上这些网站并在前面加 !，例如 s !wordpress.com !example.org。若只在某些网站上移除，请在网站前加 @，例如 s @example.com。只写网站的一行作用于内置列表：!example.com 让该网站的链接保持原样，@example.com 只清理该网站的链接。用于选择栏上的“移除跟踪参数”和“从复制的链接中移除跟踪参数”。</string>
+    <string name="clock_western_digits_title">数字使用 0-9</string>
+    <string name="clock_western_digits_subtitle">输入日期和时间时使用 123，而不是该语言自己的数字（例如 ١٢٣）</string>
+    <string name="clock_western_digits_info">“时钟”工具、“时间戳”工具和时间戳键会以 0-9 写出阿拉伯语、波斯语、孟加拉语等语言日期中的数字。月份和星期名称仍使用该语言。</string>
+    <string name="clock_alarms_info">这些设置适用于所有闹钟。每个闹钟可以在其编辑器中设置自己的铃声和贪睡时长，也可以设为不振动。</string>
+    <string name="community_publish_plugin_desc">与所有人分享 <xliff:g id="plugin_name" example="Cipher Tool">%1$s</xliff:g></string>
+    <string name="custombuttons_nav_subtitle">其他应用的快捷方式、设置开关、设置页面和要输入的文字，在按键上一点即达</string>
+    <string name="custombuttons_add_ai_title">AI 操作</string>
+    <string name="custombuttons_add_ai_subtitle">对选中内容或整个文本框执行一个 AI 操作，并用结果替换原内容</string>
+    <string name="custombuttons_kind_ai">AI 操作</string>
+    <string name="custombuttons_ai_asks_each_run">每次运行前询问提示词</string>
+    <string name="custombuttons_add_generate_title">生成的密码</string>
+    <string name="custombuttons_add_generate_subtitle">输入新的密码、PIN 或密码短语，可单独设置长度和字符</string>
+    <string name="custombuttons_kind_generate">生成的密码</string>
+    <string name="custombuttons_generate_options">生成内容</string>
+    <string name="custombuttons_generate_change">更改</string>
+    <string name="custombuttons_generate_password">密码</string>
+    <string name="custombuttons_generate_pin">PIN</string>
+    <string name="custombuttons_generate_passphrase">密码短语</string>
+    <string name="custombuttons_generate_length">长度：%1$d 个字符</string>
+    <string name="custombuttons_generate_pin_length">长度：%1$d 位数字</string>
+    <string name="custombuttons_generate_words">单词数：%1$d</string>
+    <string name="custombuttons_generate_upper">大写字母</string>
+    <string name="custombuttons_generate_digits">数字</string>
+    <string name="custombuttons_generate_symbols">符号</string>
+    <string name="custombuttons_generate_separator">单词之间</string>
+    <string name="custombuttons_generate_separator_none">无</string>
+    <string name="custombuttons_generate_separator_space">空格</string>
+    <string name="custombuttons_generate_capitalize">每个单词首字母大写</string>
+    <string name="custombuttons_generate_word_digit">添加一位数字</string>
+    <string name="custombuttons_generate_less">更少</string>
+    <string name="custombuttons_generate_more">更多</string>
+    <string name="custombuttons_pick_new_shortcut_title">新建应用快捷方式</string>
+    <string name="custombuttons_pick_new_shortcut_subtitle">选择任意应用的快捷方式，它会与您的自定义按钮保存在一起。</string>
+    <string name="custombuttons_screen_shell_banner">这里列出的是任何应用都可以打开的页面。使用 Shizuku 或 root 时，还会列出应用仅供自身使用的页面。</string>
+    <string name="custombuttons_screen_shell_action">设置</string>
+    <string name="custombuttons_screen_root_banner">Shizuku 可以打开需要权限的页面。应用完全不共享的页面需要 root：打开“使用 root”即可列出它们。</string>
+    <string name="datasaver_offline_fallback_info">使用转写服务器的语音输入、使用云端或服务器服务商的 AI 操作，以及使用“在线”引擎的翻译，都需要网络连接。开启此设置后，当手机没有网络或服务器无响应时，它们会改用您已下载的设备端模型。语音输入会使用为您的语言下载的模型，否则使用手机自带的语音输入；具体用哪个，由“语音输入”页面上的“回退使用的设备端引擎”决定。AI 操作会使用您的设备端 AI 模型。翻译会使用您已下载的设备端语言。键盘切换到设备端模型时会有简短提示。翻译还会在结果旁显示“设备端，离线”。对于没有下载模型的功能不会有任何变化；网络正常时也不会有任何变化。</string>
+    <string name="expander_date_letters_note">在日期格式中，大写 D 表示一年中的第几天（353），大写 Y 表示按周计算的年份，在新年前后会出错。要写成 2026-12-19，请用 {date:yyyy-MM-dd}。</string>
+    <string name="expander_var_get_info">短语用 {set:…} 保存的值。如果尚未保存则为空，在求和中视为 0</string>
+    <string name="expander_var_get_sample">1000</string>
+    <string name="expander_var_set_info">在输入短语时以某个名称保存一个值，本身不向文字中插入任何内容。该值可以是一个算式：{set:count={= {get:count} + 1}} 每次加一；也可以是填空字段：{set:amount={ask:金额}} 会保存您的回答</string>
+    <string name="expander_var_set_sample">（已保存，不输入）</string>
+    <string name="expander_values_title">已保存的值</string>
+    <string name="expander_values_info">您的短语用 {set:name=…} 保存、用 {get:name} 读取的值。它们保存在本机上，并随备份中的“短语”部分一起备份。值在短语被实际输入时才保存，仅被推荐时不会保存；用退格恢复触发词时，该更改也会一并撤回。点按某个值可以修改或删除它。</string>
+    <string name="expander_values_add_title">添加值</string>
+    <string name="expander_values_add_subtitle">在短语更改某个值之前先设定它的初始值，例如余额</string>
+    <string name="expander_values_add_action">添加</string>
+    <string name="expander_values_clear_title">清除所有值</string>
+    <string name="expander_values_clear_action">清除</string>
+    <string name="expander_values_clear_confirm">所有已保存的值都会被删除。读取值的短语将得到空值，算式中则按 0 计算。</string>
+    <string name="expander_values_edit_title">已保存的值</string>
+    <string name="expander_values_name_label">名称</string>
+    <string name="expander_values_value_label">值</string>
+    <string name="expander_values_edit_note">名称以字母或 _ 开头，只能包含字母、数字和 _，不区分大小写。算式读取的值可以带小数点和千位分隔符，例如 1,000.50。</string>
+    <string name="expander_values_forget">清除</string>
+    <string name="expander_search_hint">搜索触发词、名称和内容</string>
+    <plurals name="expander_search_found">
+        <item quantity="one">找到 %1$d 条短语</item>
+        <item quantity="other">找到 %1$d 条短语</item>
+    </plurals>
+    <string name="expander_search_empty">没有短语的触发词、名称、内容或标签中包含“%1$s”。</string>
+    <string name="expander_search_in_folder">位于 %1$s</string>
+    <string name="expander_show_triggers_title">显示触发词</string>
+    <string name="expander_show_triggers_subtitle">短语面板中的每个方块都显示展开它需要输入的内容</string>
+    <string name="expander_show_triggers_info">键盘面板中的每个短语方块会在名称下方的一行显示其触发词，这样面板就成了一份可输入内容的清单。与短语名称相同的触发词不会重复显示。面板的搜索也能按触发词查找短语，点按即可插入。模式短语无论如何都会显示其模式。此设置默认关闭。</string>
+    <string name="floating_button_pick_group_system">系统按键</string>
+    <string name="floating_button_pick_system_subtitle">替您按下 Android 自带的按键</string>
+    <string name="floating_button_pick_system_off_title">开启系统按键</string>
+    <string name="floating_button_pick_system_off_subtitle">返回、主屏幕、最近使用的应用、应用抽屉、通知、快捷设置、电源菜单和锁屏都需要系统按键服务。点按查看它的作用</string>
+    <string name="floating_button_drop_hide_title">拖到叉号上时</string>
+    <string name="floating_button_drop_hide_info">将按钮拖到移动时出现的叉号上后，它消失多长时间。“隐藏按钮”操作效果相同。“关闭”会关掉“显示悬浮按钮”，直到您在这里重新打开。</string>
+    <string name="floating_button_drop_hide_until_keyboard">隐藏到键盘打开或关闭时</string>
+    <string name="floating_button_drop_hide_15s">隐藏 15 秒</string>
+    <string name="floating_button_drop_hide_30s">隐藏 30 秒</string>
+    <string name="floating_button_drop_hide_1m">隐藏 1 分钟</string>
+    <string name="floating_button_drop_hide_5m">隐藏 5 分钟</string>
+    <string name="floating_button_drop_hide_off">关闭它</string>
+    <string name="fonts_tool_focus_switch_desc">把工具文本框中的按键输入发送到应用的输入框，或切换回来</string>
+    <string name="fonts_tool_write_clip_desc">在单独的一行中输入新的剪贴内容，不输入到任何输入框。再按一次即可保存</string>
+    <string name="fonts_tool_delete_word_desc">删除光标前的词</string>
+    <string name="fonts_tool_clip_collect_desc">让最新的剪贴内容收集每次新的复制，或停止收集</string>
+    <string name="fonts_tool_decode_selection_desc">解码所选文字：先尝试链接中的百分号编码，否则按 Base64 解码</string>
+    <string name="fonts_axes_preview_title">预览</string>
+    <string name="fonts_axes_reset_axis_desc">重置 <xliff:g id="axis" example="Weight">%1$s</xliff:g></string>
+    <string name="foreign_setting_long_press_hints">按键上的长按提示</string>
+    <string name="foreign_setting_number_row_hints">数字行上的提示</string>
+    <string name="foreign_setting_arrow_row">方向键行</string>
+    <string name="foreign_setting_haptic_on_long_press">长按时振动</string>
+    <string name="foreign_setting_vibrate_on_repeat">按键连发时振动</string>
+    <string name="foreign_setting_sound_on_repeat">按键连发时发声</string>
+    <string name="foreign_setting_haptics_respect_dnd">勿扰模式下不振动</string>
+    <string name="foreign_setting_space_swipe">在空格键上滑动</string>
+    <string name="foreign_setting_space_hold_swipe">在空格键上按住并滑动</string>
+    <string name="foreign_setting_backspace_swipe_words">在退格键上滑动删除整个单词</string>
+    <string name="foreign_setting_symbols_return_on_space">空格返回字母键盘</string>
+    <string name="foreign_setting_volume_cursor">音量键移动光标</string>
+    <string name="foreign_setting_space_after_suggestion">选择建议后添加空格</string>
+    <string name="foreign_setting_next_words">下一词建议</string>
+    <string name="foreign_setting_block_offensive">屏蔽冒犯性词语</string>
+    <string name="foreign_setting_inline_emoji_search">冒号后搜索表情</string>
+    <string name="foreign_setting_app_names">建议应用名称</string>
+    <string name="foreign_setting_inline_autofill">密码管理器建议</string>
+    <string name="foreign_setting_space_after_glide">滑行输入的词后添加空格</string>
+    <string name="foreign_setting_glide_space_words">滑过空格输入下一个词</string>
+    <string name="foreign_setting_glide_preview">滑行时预览词语</string>
+    <string name="foreign_setting_clipboard_history">剪贴板历史</string>
+    <string name="foreign_setting_clipboard_expiry">清除剪贴内容的时间</string>
+    <string name="foreign_setting_clipboard_max_items">保留的剪贴条数</string>
+    <string name="foreign_setting_clipboard_suggest">建议最近复制的文字</string>
+    <string name="foreign_value_never">从不</string>
+    <string name="foreign_value_no_limit">无限制</string>
+    <plurals name="foreign_value_minutes">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> 分钟</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> 分钟</item>
+    </plurals>
+    <plurals name="foreign_value_clips">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> 条剪贴内容</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> 条剪贴内容</item>
+    </plurals>
+    <string name="gallery_access_full">键盘可以显示您的所有照片和视频。</string>
+    <string name="gallery_access_partial">键盘只能显示您选择的照片。再次允许可以选择更多。</string>
+    <string name="gallery_access_none">未允许。此工具会改为打开系统选择器。</string>
+    <string name="gallery_access_allow">允许</string>
+    <string name="gallery_access_change">更改</string>
+    <string name="gallery_browse_group">浏览</string>
+    <string name="gallery_tap_info">在图库中点按照片时的操作。“全尺寸打开”会放大显示照片，您可以编辑或发送。“选中”会把照片加入待发送的照片中。照片角上的圆形勾选框始终用于选中，与此设置无关。默认为“全尺寸打开”。</string>
+    <string name="gallery_tap_open">全尺寸打开</string>
+    <string name="gallery_tap_select">选中</string>
+    <string name="gallery_columns_info">图库每行显示多少张照片。列数越多，一次显示的照片越多，每张也越小。在网格上双指缩放也会更改此设置。默认为 4。</string>
+    <string name="gallery_camera_tile_info">在图库网格开头添加一个方块，用于打开相机工具，可以拍一张新照片并发送。此设置默认开启。</string>
+    <string name="gallery_show_videos_info">在图库中将视频与照片一起列出。关闭后图库只显示照片。此设置默认开启。</string>
+    <string name="gallery_scrubber_info">在图库右边缘显示一个拖动条。拖动它可以按月快速浏览照片，在大型图库中比滚动快得多。此设置默认开启。</string>
+    <string name="gallery_start_expanded_info">图库以全屏高度打开。关闭后，它会以键盘高度打开，需要更多空间时可以向上拖高。此设置默认关闭。</string>
+    <string name="gallery_remember_album_info">图库会打开您上次查看的相册。关闭后，总是打开“最近”。此设置默认开启。</string>
+    <string name="gallery_folders_all">全部显示</string>
+    <plurals name="gallery_folders_hidden">
+        <item quantity="one">已隐藏 %d 个</item>
+        <item quantity="other">已隐藏 %d 个</item>
+    </plurals>
+    <string name="gallery_folders_none">没有键盘可见的含照片的文件夹。请先允许访问照片。</string>
+    <string name="gallery_folders_row">%1$s（%2$d）</string>
+    <string name="gallery_album_sort_info">图库中相册的排列顺序。“默认顺序”会把照片和视频最多的文件夹排在最前，并按名称列出您 Immich 服务器上的相册。“名称”按 A 到 Z 排列。“修改日期”从照片或视频最近有改动的相册开始。无论哪种顺序，“最近”、“收藏”和图库的其他集合都保持在顶部。默认为“默认顺序”。</string>
+    <string name="gallery_album_sort_default">默认顺序</string>
+    <string name="gallery_album_sort_name">名称</string>
+    <string name="gallery_album_sort_date">修改日期</string>
+    <string name="gallery_haptics_info">每次选中或取消选中照片时，手机都会轻微振动一下。</string>
+    <string name="gallery_caption_info">在图库发送栏中输入的文字放在哪里：放在图片之前还是之后发送到聊天中。“无说明框”会把文本框从发送栏中移除。默认为“图片之后”。</string>
+    <string name="gallery_caption_after">图片之后</string>
+    <string name="gallery_caption_before">图片之前</string>
+    <string name="gallery_caption_off">无说明框</string>
+    <string name="gallery_close_after_send_info">发送所选内容后，图库会关闭并恢复按键，方便您立即输入。关闭此项后，图库会保持打开，以便下次发送。此设置默认开启。</string>
+    <string name="gallery_save_edited_info">在发送前编辑照片时，编辑后的副本也会保存到手机相册中。关闭此项后，编辑后的副本只会被发送。此设置默认关闭。</string>
+    <string name="gallery_history_info">图库会记住您发送过哪些照片。它们会出现在“已发送”相册中，发送过的照片在网格中会带有标记。记录保存在本机上。无痕模式下不会记录任何内容。</string>
+    <string name="gallery_history_clear_confirm">要清除从键盘发送过的内容列表吗？</string>
+    <string name="rboard_caption">Rboard 是一个由社区整理的 Gboard 主题合集。打开此页面时，应用会从 GitHub 上的 Rboard 存储库获取列表，只有在您按下某个主题包时才会下载它。这些主题仍归其作者所有。</string>
+    <string name="rboard_list_error">应用无法读取 Rboard 列表，存储库可能已更改。</string>
+    <string name="rboard_packs_section_title">主题包</string>
+    <plurals name="rboard_pack_theme_count">
+        <item quantity="one">%1$d 个主题</item>
+        <item quantity="other">%1$d 个主题</item>
+    </plurals>
+    <string name="rboard_pack_subtitle"><xliff:g id="count" example="10 themes">%1$s</xliff:g>，作者 <xliff:g id="author" example="Someone">%2$s</xliff:g></string>
+    <string name="rboard_pack_downloading">正在获取 <xliff:g id="pack" example="Gradients">%1$s</xliff:g>…</string>
+    <string name="rboard_pack_mismatch">下载到的主题包与列表描述的不一致，因此应用没有打开它。</string>
+    <string name="rboard_pack_empty">应用无法读取此主题包中的主题。</string>
+    <string name="rboard_back_to_list">所有主题包</string>
+    <string name="hardware_shortcuts_tools_group_title">工具</string>
+    <string name="hardware_sound_style_info">“咔哒”和“标准”来自您设备的系统音效包，与系统自带键盘一致。“咔哒”是经典的按键声，“标准”是 Android 开源项目中较柔和的按键声。\n\n“啵”、“Thock”和“铃声”是 WM 键盘自带的音效。“啵”是轻柔的气泡破裂声，“Thock”是低沉的机械键盘触底声，“铃声”是一声小铃铛。这三种在所有设备上听起来都一样。\n\n下面是您设备上的音效和音效包，然后是附加组件存储库中的音效。按存储库中的某个音效可以试听，按箭头即可安装。</string>
+    <string name="hardware_sound_volume_info">按键音的音量，以其所跟随音量滑块的百分比表示。50% 时按键音以该音量的一半播放，100% 时与音频文件原始音量相同。超过 100%（最高 200%）时会比原文件更响，适用于录得太轻的音效；最响的部分会被柔化而不是被截断。默认为 50%。</string>
+    <string name="hardware_sound_pack_variants_and_roles">%1$s • 为 %2$s 提供单独的音效</string>
+    <string name="ha_banner_action_sign_in">登录</string>
+    <string name="ha_find_subtitle">点按其中一个以使用其地址</string>
+    <string name="ha_sign_in_title">使用 Home Assistant 登录</string>
+    <string name="gh_choose_subtitle">Google 自己的页面会询问使用哪个账号、哪个家庭，以及键盘可以看到哪些类型的设备。需要本机安装 Google Home 应用。</string>
+    <string name="gh_granted">已向 %1$s 授予访问权限。</string>
+    <string name="gh_module_installing">正在下载键盘的 Google Home 组件。完成后此页面会重新打开，您就可以选择家庭了。</string>
+    <string name="gh_module_failed">Google Home 组件未能下载。请检查网络连接，然后再次点按“选择家庭”。</string>
+    <string name="ha_entities_hidden_group">已隐藏</string>
+    <string name="ha_entities_hidden_info">已隐藏的方块不会出现在任何标签页和搜索中。点按即可恢复。</string>
+    <string name="ha_entities_star">收藏</string>
+    <string name="import_sticker_editor_redo_action">重做</string>
+    <string name="import_sticker_editor_dark_backdrop_action">在深色背景上显示</string>
+    <string name="import_sticker_editor_light_backdrop_action">在浅色背景上显示</string>
+    <string name="import_sticker_editor_area_tool_label">选择区域的方式</string>
+    <string name="import_sticker_editor_brush_option">画笔</string>
+    <string name="import_sticker_editor_wand_option">魔棒</string>
+    <string name="import_sticker_editor_wand_erase_hint">点按某种颜色可擦除该颜色的这一块区域，其他地方的相同颜色保留。如需精确定位，可在图片任意位置拖动以移动十字准星，然后抬起手指。</string>
+    <string name="import_sticker_editor_wand_restore_hint">点按某种颜色可恢复该颜色的这一块区域。如需精确定位，可在图片任意位置拖动以移动十字准星，然后抬起手指。</string>
+    <string name="import_sticker_editor_wand_threshold_info">像素颜色与十字准星下的颜色有多接近才会被并入该区域。如果区域内仍有斑点残留，请调高；如果区域侵入了贴纸本身，请调低。拖动滑块时最近一块区域会随之变化。</string>
+    <string name="kdeconnect_share_failed">无法发送</string>
+    <string name="keypress_popup_max_duration_title">弹出提示最长显示时间</string>
+    <string name="keypress_popup_max_duration_subtitle">用于隐藏因卡顿而残留在屏幕上的气泡的时间上限</string>
+    <string name="keypress_popup_max_duration_info">通常抬起手指时气泡就会消失。如果键盘卡顿（最常见于插入新行时），可能会漏掉抬起动作，气泡就会留在屏幕上。\n\n这是气泡存在时间的硬性上限，从按下时开始计算。超过此时间气泡一定会隐藏。\n\n与最短时间不同，这项设置与手感无关，仅用于在漏掉抬起动作时恢复，所以除非您仍看到残留的气泡，否则请保持较高的值。</string>
+    <string name="keypress_popup_on_key_title">弹出提示从按键中长出</string>
+    <string name="keypress_popup_on_key_subtitle">气泡从您按下的键中升起。关闭时，它会浮在手指上方</string>
+    <string name="keypress_popup_height_info">这是字符气泡的高度。开启“弹出提示从按键中长出”时，键盘会从您所按按键的底部开始计算高度。比按键高的气泡会延伸到按键上方，不会被手指挡住。\n\n两种气泡样式各自保存高度，因为浮动气泡从按键上方开始，所需高度更小。开启或关闭“弹出提示从按键中长出”，此滑块就会显示对应样式的高度。</string>
+    <string name="keypress_popup_offset_y_info">浮动气泡位于您所按按键的上方。如果被手指挡住，请增大此距离直到能看清。\n\n此项仅在“弹出提示从按键中长出”关闭时有效。按键上的气泡直接从按键中长出，无需设置距离，该样式请使用“弹出提示高度”。\n\n长按打开的弹出菜单有自己的距离设置，在“备选按键”下。</string>
+    <string name="keypress_popup_shape_info">这是键盘绘制的所有弹出框的外形：字符气泡、备选按键、语言列表和面板中的菜单。只有圆角和切角形状会遵循下方的圆角半径，其他形状根据弹出框本身决定圆角大小。\n\n主题可以自带形状。如果有，主题优先于此设置。</string>
+    <string name="keypress_alternates_gap_title">弹出菜单距按键的距离</string>
+    <string name="keypress_alternates_gap_subtitle">长按打开的弹出菜单位于按键上方多远</string>
+    <string name="keypress_alternates_gap_info">按住按键时，包含其备选字符的弹出菜单会位于按键上方这么远的位置，空格键上的语言列表也一样。如果手指挡住了弹出菜单，请调高。靠近键盘顶部时，弹出菜单会停在屏幕边缘。\n\n点按时显示的预览气泡有自己的距离设置，在“按键弹出提示”下。</string>
+    <string name="keypress_hold_symbols_info">在某个字母下方输入一个符号，在任何布局上长按该字母时都会优先提供它，替代布局原本放在那里的符号或数字；角标提示也会显示它。用空格分隔的多个符号会按顺序填入弹出菜单。留空则保留布局自己的设置。各框按您所用布局的顺序排列。SwiftKey、Gboard 和三星分别会填入这些键盘使用的符号集，每个符号的位置与它们键盘上的相同。</string>
+    <string name="keypress_hold_symbols_number_row_info">当字母上方有一行数字（数字行或布局自带的数字行）时，最上面一行字母长按对应的内容。留空的框会沿用上面几行中该字母的设置。Gboard 会填写这些；SwiftKey 在这里保留数字，三星则没有可替换的。</string>
+    <string name="langemoji_emoji_categories_emoticons">颜文字</string>
+    <string name="langemoji_emoji_categories_text_art_note">您的表情。按此整理其标签</string>
+    <string name="langemoji_emoji_order_reset_desc">将此分类恢复为目录顺序</string>
+    <plurals name="languages_more_layouts_subtitle">
+        <item quantity="one">另有 %1$d 个来自 Keyman 项目的布局</item>
+        <item quantity="other">另有 %1$d 个来自 Keyman 项目的布局</item>
+    </plurals>
+    <string name="languages_suggestion_text_size_info">为<xliff:g id="language" example="Chinese">%1$s</xliff:g>单独设置建议栏中词语的大小，在中文、日语和粤语中也用于候选行。您的其他语言保持“外观 › 工具栏”中的大小。适用于需要更大字号才能看清的文字，例如在汉字上方标注拼音的字体。超过正常大小 1.6 倍后，词语只能放大到行高和其宽度所允许的范围。如需更大的字，请在“布局 &amp; 大小”中调高“工具栏高度”。重置后此行会重新跟随“外观 › 工具栏”。</string>
+    <string name="languages_neural_leads_info">空格键通常会输出按拼读规则拼出的内容。当它不是<xliff:g id="language" example="Bengali">%1$s</xliff:g>词表或您自己的词中的词，且已知拼写列表中也没有您所输入内容的对应项时，此项会让模型给出的、词表中存在的最佳读法排在前面，按空格即可输出它。规则拼出的结果紧随其后，点一下即可选用。\n\n在测试词上，所有提供此开关的语言中空格键输出正确词的次数都更多：例如孟加拉语从每 100 个词中 25 个提高到 53 个，卡纳达语从 44 个提高到 62 个，印地语从 40 个提高到 48 个。代价是：按规则拼写正确但不在词表中的人名或生僻词，可能会变成一个看起来相似的词表中的词。词表已知的词不受影响。</string>
+    <string name="languages_rime_library_missing">RIME 需要其运行库，大约 <xliff:g id="size" example="2.9 MB">%1$s</xliff:g>。在下载完成前，由内置引擎输入。</string>
+    <string name="languages_mozc_library_missing">Mozc 需要其运行库，大约 <xliff:g id="size" example="2.9 MB">%1$s</xliff:g>。在下载完成前，由内置引擎输入。</string>
+    <string name="languages_chewing_library_missing">Chewing 需要其运行库，大约 <xliff:g id="size" example="560 KB">%1$s</xliff:g>。在下载完成前，由内置引擎输入。</string>
+    <string name="layout_rtl_brackets_as_written_title">按书写方向输入括号</string>
+    <string name="layout_rtl_brackets_as_written_subtitle">在从右到左的键盘上，( 键输入 (，) 键输入 )，与三星键盘相同</string>
+    <string name="layout_rtl_brackets_as_written_info">阿拉伯语、波斯语或希伯来语等从右到左的文字会镜像显示所有括号，因此左括号 ( 看起来像 )。关闭（默认）时，每个括号键输入的字符在文字中显示为键上的字形，与 Gboard 相同：要输入左括号，请点按画着 ) 的键。开启时，每个键输入的正是键上的字符，因此与英文一样，用 ( 开始、用 ) 结束括号，文字中会镜像显示。[ ]、{ }、&lt; &gt;、« »、≤ ≥ 和 ≪ ≫ 以及长按弹出菜单中的括号也是如此。数字键盘和电话键盘始终输入键上的字符。</string>
+    <string name="layout_symbols_return_newline_title">换行后返回</string>
+    <string name="layout_symbols_return_newline_subtitle">回车换行时离开 ?123</string>
+    <string name="layout_symbols_return_newline_info">在 ?123 键盘上按回车换行时，键盘会切回字母键盘，使新行以字母开始。“发送后返回”针对发送或搜索的回车；此项针对换行。无论是否开启“返回字母键盘”都有效，默认关闭。</string>
+    <string name="layout_editor_broadcast_extras_label">附加参数</string>
+    <string name="layout_editor_broadcast_extras_hint">每行一个 name=value。true 和 false 作为开关发送，42 或 2.5 作为数字发送，其他内容作为文本发送。将值放在 \"引号\" 中，则无论是什么都作为文本发送。</string>
+    <string name="layout_editor_broadcast_extras_error">每一行的 = 前都需要有名称</string>
+    <string name="layout_editor_broadcast_package_label">只发送给此应用</string>
+    <string name="layout_editor_broadcast_package_hint">包名，例如 com.arlosoft.macrodroid。留空则任何监听此操作的应用都能收到。</string>
+    <string name="layout_editor_broadcast_more_title">附加参数和应用</string>
+    <string name="layout_editor_broadcast_more_none">无</string>
+    <plurals name="layout_editor_broadcast_more_count">
+        <item quantity="one">另外 %1$d 个</item>
+        <item quantity="other">另外 %1$d 个</item>
+    </plurals>
+    <string name="layout_editor_alternate_details_title">弹出菜单项</string>
+    <string name="layout_editor_alternate_action_title">操作</string>
+    <string name="layout_editor_alternate_icon_title">弹出菜单中的图标</string>
+    <string name="layout_editor_alternate_label_title">弹出菜单中的标签</string>
+    <string name="layout_editor_alternate_label_hint">为此项显示的文字或表情，例如 🌙。如果设置了图标，则显示图标</string>
+    <string name="layout_editor_move_key_label">移动按键</string>
+    <string name="layout_editor_json_caption">这是应用存储的布局内容。在这里编辑可以修改网格编辑器中没有对应控件的内容。再次打开此页面时，应用会重新格式化文本，省略与默认值相同的值，也不会保留您的空格排版。</string>
+    <string name="layout_editor_json_field_label">布局 JSON</string>
+    <string name="panel_layout_reset_desc">重置<xliff:g id="panel" example="Emoji panel">%1$s</xliff:g></string>
+    <string name="layout_editor_popup_caption">键盘会这样显示弹出菜单，高亮的项就是普通长按时输入的内容。按另一项可将其放到最前。要移动某一项，请长按后拖动。要移除，请将其向下拖到“移除”上。</string>
+    <string name="layout_editor_multi_caption">按按键以选中，再按一次取消。同一行中相邻的按键会一起移动，可用箭头或拖动其中一个来移动，两个按键可以互换位置。</string>
+    <string name="lookup_settings_tap_subtitle">为悬浮按钮添加“查词”操作。需要屏幕读取。</string>
+    <string name="lookup_settings_style_subtitle">来自选择菜单的词始终使用底部面板</string>
+    <string name="lookup_settings_style_info">点按的词的释义如何显示。“词语旁边”会在词旁打开一张小卡片。“底部面板”会从屏幕底部打开一个较大的面板。来自选择菜单的词始终使用底部面板。</string>
+    <string name="lookup_settings_style_sheet">底部面板</string>
+    <string name="lookup_settings_style_popup">词语旁边</string>
+    <string name="models_native_import_where_info">此离线版本无法下载该功能所需的库。请获取其文件，并在“设置 › 隐私 › 功能库”中导入。也可以从同一发布页面安装标准版本覆盖此版本，标准版本会自行下载。您的设置和学习到的词语都会保留。</string>
+    <string name="models_llm_import_error_gguf_only">此版本只能运行 GGUF 模型。LiteRT-LM 文件（.litertlm、.task）需要 Google Play 版或 GitHub 版。</string>
+    <string name="models_whisper_compute_not_fetched">手机上还没有 GPU 版的 whisper.cpp，因此模型在 CPU 上运行。下次听写时会再次请求下载</string>
+    <string name="photo_unsplash_key_label">Unsplash 访问密钥</string>
+    <string name="photo_unsplash_key_hint">在 unsplash.com/developers 免费获取密钥</string>
+    <string name="photo_pexels_key_label">Pexels API 密钥</string>
+    <string name="photo_pexels_key_hint">在 pexels.com/api 免费获取密钥</string>
+    <string name="photo_reveal_title">显示更多照片内容</string>
+    <string name="photo_reveal_body">应用已将按键和工具圆圈设为半透明，以便显示更多照片。可在此主题中更改按键颜色来调整。</string>
+    <string name="photo_rotation_on_subtitle">关闭后重新显示主题自带的图片</string>
+    <string name="photo_rotation_on_info">键盘会自动更换背景照片。关闭此项可重新显示各主题自带的图片。如需保留当前显示的照片，请从您的照片收藏中将其设为主题背景。</string>
+    <string name="plugins_icons_library_rename">重命名</string>
+    <string name="privacy_handwriting_status_missing_with_library_sized">未下载。<xliff:g id="model_size" example="25.8 MB">%1$s</xliff:g>，需先下载手写引擎（<xliff:g id="library_size" example="6.9 MB">%2$s</xliff:g>）</string>
+    <string name="privacy_native_downloads_on_subtitle">开启：功能首次使用时从 GitHub 下载其所需的库</string>
+    <string name="privacy_native_downloads_off_subtitle">关闭：需要库的功能会提示，而不会下载</string>
+    <string name="privacy_native_import_title">功能库</string>
+    <string name="privacy_native_import_subtitle">本机已有 %1$d / %2$d 个。这是离线版本，无法下载：请在另一台设备上获取文件后在此导入，或安装标准版本覆盖此版本</string>
+    <string name="privacy_qualcomm_licence_info">设备端 AI 可以在手机的 NPU 上运行，速度更快且更省电。这需要高通的 QNN 运行时，高通按其自己的许可协议提供。开启此项可阅读并接受许可协议，然后从 Maven Central 下载运行时。在此之前，设备端 AI 不使用 NPU 运行。</string>
+    <string name="privacy_qualcomm_licence_accepted">已接受许可协议。NPU 运行时将从 Maven Central 下载。</string>
+    <string name="privacy_qualcomm_licence_not_accepted">未接受。设备端 AI 无法使用 NPU。</string>
+    <string name="privacy_lock_group_title">锁定</string>
+    <string name="privacy_lock_subtitle">在打开您所选的页面、删除按钮和键盘工具之前，要求验证指纹、PIN、密码或图案</string>
+    <string name="privacy_lock_enabled_info">在打开您在下方勾选的页面和工具之前，以及在执行您勾选的删除按钮之前，键盘会要求验证您的指纹，或在此页面设置的 PIN、密码或图案。关闭此设置前也会再次验证，这样拿着您已解锁手机的人无法直接把它关掉。\n\n这是对页面和工具的锁定，而不是加密，不会改变任何数据的存储方式。设置导出、Android 备份、开启 USB 调试的电脑和已 root 的手机仍然可以访问相同的数据。输入文字时从不要求验证。此锁定要防范的是这种情况：有人拿起您已解锁的手机看上半分钟。\n\n如果锁定使用指纹，而您删除了本机所有指纹和屏幕锁，锁定会自动让开，页面正常打开。因为此时已无可验证的依据，而您绝不能被关在自己的设置之外。在此设置的 PIN、密码或图案永远不会让开。如果忘记了，可在其面板上点“忘记了？”，改用本机的指纹或屏幕锁验证。</string>
+    <string name="privacy_lock_whole_app_title">整个应用</string>
+    <string name="privacy_lock_relock_info">一次验证后，在此时间结束前所有锁定页面都会打开。键盘上的工具则以键盘为准，键盘关闭时会再次锁定。删除按钮无论您多久之前验证过都会再次询问，因为那是数据永久消失前的最后一步。</string>
+    <string name="privacy_lock_threat_info">锁定只是隐藏这些页面和工具，并不会加密其中的内容。设置导出、Android 备份、开启 USB 调试的电脑和已 root 的手机仍然可以读取相同的数据。</string>
+    <string name="privacy_permissions_screen_content_subtitle">允许悬浮 AI 按钮、AI 回复和 AI 建议在您使用时读取屏幕</string>
+    <string name="providers_summary_outdated">有新版本，打开以更新</string>
+    <string name="providers_edit">编辑</string>
+    <string name="providers_type_new_server">添加其他服务器</string>
+    <string name="rows_snippet_expansions_body">第一个为默认项。添加更多后，键盘会在建议栏上提供所有选项。</string>
+    <string name="rows_recent_stack_plain_first_title">输入前并排显示</string>
+    <string name="rows_recent_stack_plain_first_subtitle">输入框为空时，建议照常排成一行；从您输入第一个词开始，建议栏改为堆叠显示</string>
+    <string name="rows_recent_stack_plain_first_info">输入框为空时还没有可堆叠的词，因此建议栏会像普通建议栏一样并排显示最初的建议。一旦您输入、滑行或选择了一个词，它就会切换为堆叠列；当输入框再次变空（例如发送消息后）时恢复为普通单行。建议栏始终保持堆叠时的高度，因此键盘大小不会变化。</string>
+    <string-array name="search_word_groups">
+        <item>haptics haptic vibration vibrate vibrations vibrator buzz rumble 振动 震动 触感 触觉反馈</item>
+        <item>sound sounds audio volume beep loud mute silent 声音 音效 音量 静音</item>
+        <item>press tap taps tapping click clicks touch hit 按 按下 点按 点击 触摸</item>
+        <item>colour color colours colors coloured colored 颜色 配色 色彩</item>
+        <item>dark night amoled oled 深色 暗色 夜间 黑色</item>
+        <item>light day bright 浅色 亮色 日间</item>
+        <item>background wallpaper backdrop 背景 壁纸</item>
+        <item>photo photos picture pictures image images 照片 图片 图像</item>
+        <item>font fonts typeface typefaces typography lettering 字体 字形</item>
+        <item>glide swipe swiping gesture gestures trace 滑行 滑动 手势</item>
+        <item>autocorrect autocorrection correction corrections spellcheck spelling spell typo typos mistake mistakes 自动更正 纠错 拼写 错别字</item>
+        <item>suggestion suggestions prediction predictions predictive autocomplete autocompletion candidates 建议 联想 预测 候选 候选词</item>
+        <item>emoji emojis emoticon emoticons smiley smileys 表情 表情符号 颜文字</item>
+        <item>clipboard clip clips copy paste 剪贴板 剪贴 复制 粘贴</item>
+        <item>snippet snippets shortcut shortcuts abbreviation abbreviations macro macros expansion phrase phrases 短语 快捷短语 缩写 宏 扩展</item>
+        <item>dictionary dictionaries wordlist wordlists lexicon vocabulary 词典 词库 词汇</item>
+        <item>language languages locale locales 语言</item>
+        <item>layout layouts keymap keymaps qwerty azerty dvorak colemak 布局 键盘布局 九键 全键盘</item>
+        <item>number numbers numeric numeral numerals digit digits 数字 数字键盘</item>
+        <item>symbol symbols punctuation 符号 标点</item>
+        <item>incognito private privacy anonymous 无痕 隐私 私密 匿名</item>
+        <item>backup backups restore export exports import imports migrate transfer 备份 恢复 导出 导入 迁移</item>
+        <item>voice speech dictation dictate microphone mic speak spoken transcription 语音 听写 麦克风 说话 转写</item>
+        <item>accessibility talkback screenreader 无障碍 读屏 屏幕阅读器</item>
+        <item>cursor caret 光标</item>
+        <item>delete backspace erase remove 删除 退格 清除</item>
+        <item>spacebar space 空格 空格键</item>
+        <item>capitals capital capitalise capitalize uppercase caps 大写 首字母大写</item>
+        <item>popup popups bubble 弹出 弹窗 气泡</item>
+        <item>ai llm gpt chatgpt claude gemini chatbot assistant 人工智能 大模型 助手 通义 千问</item>
+        <item>otp 2fa verification 验证码 两步验证</item>
+        <item>power battery energy 电源 电池 耗电</item>
+        <item>handwriting handwrite stylus pen ink scribble 手写 手写笔</item>
+        <item>calculator calc math maths arithmetic 计算器 计算 数学</item>
+        <item>flashlight torch 手电筒</item>
+        <item>currency money exchange 货币 汇率 换算</item>
+        <item>password passwords passphrase 密码 密码短语</item>
+        <item>qr barcode 二维码 条形码 扫码</item>
+        <item>plugin plugins addon addons extension extensions 插件 附加组件 扩展</item>
+        <item>grammar proofread proofreading 语法 校对</item>
+        <item>animation animations motion transition transitions 动画 动效 过渡</item>
+        <item>radius corner corners rounded round 圆角 半径</item>
+        <item>gap gaps spacing padding margin 间距 间隔 边距</item>
+        <item>opacity transparency alpha translucent 透明度 不透明度 半透明</item>
+        <item>size sizes scale zoom 大小 尺寸 缩放</item>
+        <item>toolbar toolbox 工具栏 工具箱</item>
+        <item>sticker stickers 贴纸</item>
+        <item>gif gifs 动图</item>
+        <item>enable disable turn activate deactivate 开启 关闭 启用 停用</item>
+        <item>hide show display visibility 隐藏 显示</item>
+        <item>keyboard ime 键盘 输入法</item>
+        <item>update updates upgrade version 更新 升级 版本</item>
+        <item>search find lookup 搜索 查找 查词</item>
+        <item>translate translation translator 翻译 译文</item>
+        <item>notification notifications 通知</item>
+        <item>contact contacts addressbook 联系人 通讯录</item>
+        <item>trail trace tail 轨迹 拖尾</item>
+        <item>sensitive password secret 敏感 密码 机密</item>
+        <item>offensive swear swearing swearwords curse cursing profanity profane rude vulgar 冒犯 脏话 粗口 不雅</item>
+        <item>hold long 长按 按住</item>
+    </string-array>
+    <string name="selection_macros_ai_icons_title">AI 按钮只显示图标</string>
+    <string name="selection_macros_ai_icons_subtitle">每个 AI 按钮只显示其图标或表情，不显示文字</string>
+    <string name="selection_macros_ai_icons_info">您在“AI 按钮”下选择的 AI 按钮只显示图片，大小为上方的图标大小。自带的操作有自己的图标；您自己的操作可以在“管理 AI 操作”的编辑器中设置图标或表情。</string>
+    <string name="selection_macros_text_size_title">文字大小</string>
+    <string name="selection_macros_text_size_subtitle">操作栏上文字的大小，包括 AI 按钮</string>
+    <string name="selection_macros_text_size_info">选择操作栏上的名称、其 AI 按钮以及某些操作打开的选项行（例如大小写选项）的大小。默认为 14。</string>
+    <string name="selection_macros_text_size_value"><xliff:g id="size" example="14">%1$d</xliff:g> sp</string>
+    <string name="search_kw_servers">mirror self-hosted proxy instance endpoint forgejo codeberg gitea gitlab tethered 镜像 自托管 代理 实例 端点 服务器</string>
+    <string name="servers_group_title">服务器</string>
+    <string name="servers_group_info">键盘调用此服务时使用的地址。留空则使用该服务自己的服务器。此设置也位于“高级 › 服务器”中。</string>
+    <string name="settings_hidden_rows_info">设置详细程度会让每个页面省略部分设置。开启此项后，含有隐藏设置的分组末尾会有一行显示隐藏了多少项，点按即可就地显示。关闭此项后，隐藏的设置不会留下任何提示，只能通过搜索找到。此设置默认开启。</string>
+    <string name="shell_debug_log_diagnostic_title">诊断版本</string>
+    <string name="shell_debug_log_diagnostic_body">此版本会在屏幕上显示崩溃报告，而不是 Android 的“应用已停止运行”对话框。这样无需电脑也能从设备上复制崩溃堆栈。</string>
+    <string name="shell_access_group_title">Shizuku 或 root</string>
+    <string name="shell_access_group_info">在 Shizuku 运行或拥有 root 时，键盘可以自行授予那些原本需要在系统设置中逐个页面开启的权限。每项授权都会照常显示在系统设置中，也可在那里撤销。在您开启之前，这里的任何功能都不会运行。</string>
+    <string name="shell_access_enabled_subtitle">下方的一键授权，以及为 AI 回复读取聊天内容</string>
+    <string name="shell_access_enabled_info">允许键盘为下列功能使用 Shizuku 或 root。启用后，通常需要进入系统设置才能授予的权限一点即可授予，AI 回复也能读取屏幕上的聊天内容。除了下方各项开启的功能外，此权限不会用于其他任何用途。</string>
+    <string name="shell_access_default_keyboard_subtitle">在键盘列表中启用 WM 键盘并切换到它</string>
+    <string name="shell_access_grant_permissions_subtitle">一次性授予麦克风、相机、联系人等权限，无需逐个确认</string>
+    <string name="shell_access_notification_access_subtitle">用于在建议栏显示一次性验证码和媒体控制</string>
+    <string name="shell_access_sensitive_codes_subtitle">Android 15 及更高版本会对键盘隐藏通知中的一次性验证码。此项允许键盘读取它们以显示验证码标签</string>
+    <string name="shell_access_screen_content_subtitle">开启悬浮 AI 按钮读取屏幕所用的无障碍服务</string>
+    <string name="shell_access_secure_settings_subtitle">让应用启动器无需每次使用 shell 即可更改自由窗口</string>
+    <string name="shell_access_spell_checker_subtitle">将 WM 键盘的拼写检查器设为所有应用使用的拼写检查器</string>
+    <string name="shell_access_reply_screen_subtitle">打开回复面板时，会加入屏幕上的消息，您的在右侧，对方的在左侧</string>
+    <string name="shell_access_reply_screen_info">打开 AI 回复面板时，键盘会读取屏幕上的消息并交给模型，您的消息在右侧，对方的在左侧。这样生成的回复会贴合对话。这些消息会发送给您使用的 AI 服务商。</string>
+    <string name="shell_access_result_done">完成</string>
+    <string name="shell_access_capture_subtitle">OCR、翻译和 AI 回复会多一个读取键盘上方屏幕内容的按钮，且不会弹出录屏提示</string>
+    <string name="shell_access_capture_info">为 OCR、翻译和 AI 回复提供一个读取键盘上方屏幕内容的按钮。没有 Shizuku 或 root 时，Android 每次都会弹出录屏提示；有了它们则不会提示。</string>
+    <string name="shell_access_result_partial">已授予 %1$d / %2$d 项。Android 拒绝了其余各项，例如由键盘之后安装的应用所定义的权限。</string>
+    <string name="shell_access_result_failed">Android 拒绝了。请检查 Shizuku 或您的 root 管理器。</string>
+    <string name="shell_access_result_refused">Android 拒绝了：%1$s</string>
+    <string name="shell_access_result_not_started">Shizuku 或 Sui 已允许键盘，但没有执行命令。请重启手机，或开启“使用 root”。</string>
+    <string name="shell_access_result_no_access">请先启动 Shizuku 并允许键盘，或开启 root</string>
+    <string name="feature_libraries_first_sized_line">同时下载运行它所需的库（<xliff:g id="size" example="6.9 MB">%1$s</xliff:g>）</string>
+    <string name="theme_key_picture_swap">交换</string>
+    <string name="theme_glass_fallback_body">手机无法对键盘背后进行模糊处理时（旧版 Android、省电模式、悬浮键盘），键盘绘制时的最低不透明度。按键是在模糊背景上设计的，此设置可在没有模糊时保持按键清晰可读。当背后的按键没有模糊时，玻璃效果的弹出框和菜单也会使用此值。</string>
+    <string name="todo_due_change_action">更改日期</string>
+    <string name="tooldetail_todo_keep_reminders_title">保留提醒直到手动关闭</string>
+    <string name="tooldetail_todo_keep_reminders_subtitle">提醒会一直保留，直到您点按“完成”或“关闭”</string>
+    <string name="tooldetail_todo_keep_reminders_info">任务提醒不会被误清除：“全部清除”不会清除它，它旁边还会多一个“关闭”按钮（与“完成”并列）。在 Android 14 及更高版本上，手机解锁时仍可滑动将其移除，这是 Android 对所有应用都允许的。</string>
+    <string name="toolai_ai_provider_title">服务商</string>
+    <string name="toolai_ai_ollama_group_title">Ollama 服务器</string>
+    <string name="toolai_ai_lm_studio_group_title">LM Studio 服务器</string>
+    <string name="toolai_ai_compatible_group_title">其他服务</string>
+    <string name="toolai_ai_anthropic_key_label">Anthropic API 密钥</string>
+    <string name="toolai_ai_openai_key_label">OpenAI API 密钥</string>
+    <string name="toolai_ai_gemini_key_label">Gemini API 密钥</string>
+    <string name="toolai_ai_anthropic_key_hint">在 console.anthropic.com 的 API keys 页面获取密钥</string>
+    <string name="toolai_ai_openai_key_hint">在 platform.openai.com 的 API keys 页面获取密钥</string>
+    <string name="toolai_ai_gemini_key_hint">在 aistudio.google.com 免费获取密钥</string>
+    <string name="toolai_ai_xai_key_label">xAI API 密钥</string>
+    <string name="toolai_ai_xai_key_hint">在 console.x.ai 的 API keys 页面获取密钥</string>
+    <string name="toolai_ai_deepseek_key_label">DeepSeek API 密钥</string>
+    <string name="toolai_ai_deepseek_key_hint">在 platform.deepseek.com 的 API keys 页面获取密钥</string>
+    <string name="toolai_ai_brave_key_label">Brave API 密钥</string>
+    <string name="toolai_ai_brave_key_hint">在 api-dashboard.search.brave.com 获取密钥。密钥需要 Answers 套餐</string>
+    <string name="toolai_ai_brave_key_search_hint">留空则使用网页搜索工具的密钥</string>
+    <string name="toolai_ai_compatible_key_label">API 密钥</string>
+    <string name="toolai_ai_compatible_key_hint">如果该服务不需要密钥，请留空</string>
+    <string name="toolai_ai_compatible_url_label">服务地址</string>
+    <string name="toolai_ai_compatible_url_hint">例如 https://openrouter.ai/api/v1。应用会在末尾加上 /chat/completions。</string>
+    <string name="toolai_ai_brave_info">Brave 在撰写每个回答之前都会先搜索网络，因此适合询问事实和近期事件。您的密钥需要 Answers 套餐，只有 Search 套餐的密钥无法使用。Brave 只接受单条消息，因此应用会把指令和之前的对话与您的文字一起发送。</string>
+    <string name="toolai_ai_compatible_info">用于请求格式与 OpenAI 相同的服务，例如 OpenRouter、Groq、Together 或 Mistral。普通 HTTP 地址只在您的网络中传输，因此请将服务器放在您信任的网络中。</string>
+    <string name="toolai_ai_model_label">模型</string>
+    <string name="toolai_ai_server_address_label">服务器地址</string>
+    <string name="toolai_ai_ollama_url_hint">例如 http://192.168.0.10:11434。请使用您电脑的局域网地址。</string>
+    <string name="toolai_ai_lm_studio_url_hint">例如 http://192.168.0.10:1234。请在 LM Studio 中开启本地服务器。</string>
+    <string name="toolai_ai_local_server_info">启动 Ollama 时请设置 OLLAMA_HOST=0.0.0.0，以便设备能够访问。在 LM Studio 中，请开启“serve on local network”。普通 HTTP 流量只在您的网络中传输。</string>
+    <string name="toolai_ai_hold_menu_title">长按选择操作</string>
+    <string name="toolai_ai_hold_menu_subtitle">长按工具栏上的 AI 工具以选择并执行操作</string>
+    <string name="toolai_ai_hold_menu_info">长按工具栏上的 AI 工具会列出面板中的操作。选择一项后会立即对选中内容执行（未选中时对整个输入框执行），结果会在 AI 面板中等待您应用。每次都要询问提示词的操作不会列出。如果您在工具栏设置页面为 AI 工具的长按指定了其他功能，则以该功能为准。此设置默认开启。</string>
+    <string name="toolai_strip_suggest_info">在密码框、关闭了建议的输入框以及无痕模式下，应用从不发出请求。每输入一个词后的停顿发出一次请求，新的按键会取消该请求。点按建议即可插入，沿建议滑动可逐词插入。长按可隐藏 AI 建议，直到您切换到其他输入框。</string>
+    <string name="toolai_strip_suggest_chat_info">屏幕读取服务会在您打开文本框时、发送消息后输入框再次变空时，以及输入期间最多每 20 秒读取一次键盘上方的消息。每次请求最多附带最近 10 条消息（约 1,200 个字符），并根据消息在屏幕哪一侧标记为您的或他人的。时间、顶栏以及看起来像密码的内容都会被排除，离开输入框后不保留任何内容。请在“隐私 › 权限”中开启此服务。默认关闭。</string>
+    <string name="toolai_ai_builtin_info">“运行”让模型在需要时随时使用某个工具。“询问”会先向您展示每次请求及其要发送的内容，由您决定是否允许。“关闭”则让模型无法使用该工具。每个开启的工具都会在每次请求中向模型描述一遍，每次都会有少量开销；设备端的小模型最好只开启少数几个。</string>
+    <string name="toolai_ai_action_icon_label">图标或表情</string>
+    <string name="toolai_ai_action_icon_hint">它在选择操作栏上的按钮显示什么。输入一个表情，或选择一个图标。留空则使用默认图标</string>
+    <string name="toolai_ai_action_icon_pick_desc">选择图标</string>
+    <string name="toolai_api_key_builtin_hint">此字段为空。应用会使用内置的密钥。</string>
+    <string name="tooldetail_camera_haptics_subtitle">快门、控件和倒计时时振动</string>
+    <string name="tooldetail_camera_haptics_info">使用键盘的振动样式和强度（在“输入 → 反馈”中）。如果键盘振动已关闭，相机工具也不会振动。</string>
+    <string name="tooldetail_dictionary_sources_subtitle">工具查找释义的来源及顺序</string>
+    <string name="tooldetail_trackpad_mouse_info">开启“鼠标模式”，然后用触控板角落的标签把触控板切换为“鼠标”，它就会在键盘上方的应用上移动指针。点按即单击，双指点按即右键单击，双指拖动即滚动，按住后拖动即拖放。键盘可以使用 Shizuku 时点击会通过 Shizuku 发送，否则通过触控鼠标服务发送。</string>
+    <string name="tooldetail_trackpad_mouse_route_shell">通过 Shizuku，作为真实鼠标：右键菜单、滚轮滚动和悬停都与插入鼠标时一样</string>
+    <string name="tooldetail_trackpad_mouse_route_service">通过触控鼠标服务：单击是在指针处点按，右键单击是长按，滚动是滑动。点按以打开 Android 无障碍设置</string>
+    <string name="tooldetail_trackpad_mouse_route_off">尚未设置。点按以开启触控鼠标服务，或使用下方的 Shizuku，以便指针可以点击</string>
+    <string name="tooldetail_power_drop_popup_subtitle">停止在每个按键上方显示字符气泡</string>
+    <string name="tooldetail_power_drop_stats_subtitle">停止统计您的输入。省电期间的天数不做任何记录</string>
+    <string name="tooldetail_sound_haptics_info">振动样式和强度位于“按键 › 触感反馈”中。此工具的面板可在键盘上更改相同的设置。</string>
+    <string name="tooldetail_handwriting_zinnia_info">zinnia 是一个小型开源识别器，其模型来自 Tegaki 项目的手写数据。它一次识别一个字，准确度不如 ML Kit，但不依赖 Google 的任何组件。不含 ML Kit 的版本（例如 F-Droid 版）始终使用它。简体或繁体中文跟随中文设置中的“繁体字”开关。</string>
+    <string name="tooldetail_translate_key_group">API 密钥</string>
+    <string name="tooldetail_translate_key_label">Cloud Translation API 密钥（可选）</string>
+    <string name="tooldetail_translate_key_hint">没有密钥时，翻译使用 Google 免费的公共接口</string>
+    <string name="tooldetail_translate_info">无论哪种方式，键盘都会把您要翻译的文字发送给 Google，且仅在翻译面板打开时发送。免费接口是非官方的，且有频率限制。使用 Cloud Translation 密钥则是官方且稳定的。如果您在下方设置了 DeepL，文字会改为发送给 DeepL，只有 DeepL 不支持的语言才发送给 Google。</string>
+    <string name="tooldetail_translate_server_group">您的翻译服务器</string>
+    <string name="tooldetail_translate_server_info">可选。用于您自己运行的服务器，或您付费使用的、响应 OpenAI chat completion 请求的服务：llama.cpp、Ollama、LM Studio、vLLM、LocalAI 等。在此填写地址后，“在线”引擎会把所有翻译都发送到该服务器，且不发给其他任何服务，即使服务器出错也是如此。选择“自动”时，不在设备上进行的翻译会发送给它。键盘会请模型进行翻译并发送文字。</string>
+    <string name="tooldetail_translate_server_url_label">服务器地址</string>
+    <string name="tooldetail_translate_server_url_hint">例如 http://192.168.1.10:8080/v1。留空则使用常规服务。</string>
+    <string name="tooldetail_translate_server_model_label">模型（可选）</string>
+    <string name="tooldetail_translate_server_model_hint">服务器上模型的名称。如果服务器只有一个模型，请留空。</string>
+    <string name="tooldetail_translate_server_key_label">服务器 API 密钥（可选）</string>
+    <string name="tooldetail_translate_server_key_hint">仅用于需要密钥的服务器</string>
+    <string name="tooldetail_deepl_info">DeepL 是可选的。在您添加 DeepL API 密钥或服务器地址之前，不会有任何变化。请在您的 DeepL 账户中获取密钥。免费套餐每月包含 500,000 个字符。只有在您翻译或点按 DeepL Write 时，键盘才会向 DeepL 发送文字。</string>
+    <string name="tooldetail_deepl_key_label">DeepL API 密钥</string>
+    <string name="tooldetail_deepl_key_hint">免费密钥以 :fx 结尾。键盘会为您的密钥选择正确的 DeepL 服务器。</string>
+    <string name="tooldetail_deepl_endpoint_label">DeepL 服务器（可选）</string>
+    <string name="tooldetail_deepl_endpoint_hint">用于您自己运行的代理。留空则使用 DeepL 服务器。</string>
+    <string name="tooldetail_deepl_translate_subtitle">在线引擎使用 DeepL。DeepL 不支持的语言使用常规服务。</string>
+    <string name="tooldetail_sticker_recent_first_title">最近发送的排在前面</string>
+    <string name="tooldetail_sticker_recent_first_subtitle">“我的贴纸”会把您最近发送的贴纸列在最上面</string>
+    <string name="tooldetail_sticker_recent_first_info">每次发送您自己的贴纸后，下次显示列表时它会移到“我的贴纸”的最前面（在“全部”和它所属的贴纸包中都是如此）。未发送过的贴纸保持原位排在后面，搜索结果保持自己的顺序。键盘会记录每张贴纸的发送时间，仅保存在本机，关闭此项会删除该记录。默认关闭。</string>
+    <string name="tooldetail_media_keys_group">来源和 API 密钥</string>
+    <string name="tooldetail_media_klipy_hint">在 partner.klipy.com 免费获取。Tenor API 已于 2026 年年中关闭</string>
+    <string name="tooldetail_media_giphy_label">GIPHY API 密钥</string>
+    <string name="tooldetail_media_giphy_hint">在 developers.giphy.com 免费获取</string>
+    <string name="tooldetail_media_gifcities_subtitle">同时搜索 Internet Archive 保存的 GeoCities GIF，无需密钥</string>
+    <string name="tooldetail_media_gifcities_info">GifCities 收录了 Internet Archive 在 2009 年之前从 GeoCities 个人主页上保存的 GIF：施工中标志、旋转的地球、小巧的动画剪贴画。您的搜索会发送到 gifcities.archive.org，GIF 从 web.archive.org 加载。这些 GIF 没有内容分级，因此内容过滤对它们无效。仅限 GIF，不包括贴纸。</string>
+    <string name="tooldetail_media_info">GIF 和贴纸工具共用这里的所有设置以及下方的内容过滤。任意一个密钥就够了。每个有密钥的来源都会显示在面板中。</string>
+    <string name="tooldetail_media_sources_header">多个来源</string>
+    <string name="tooldetail_media_source_tabs_desc">面板上每个来源一个标签</string>
+    <string name="tooldetail_media_source_mixed_desc">一个网格，均匀混合所有来源的结果</string>
+    <string name="tooldetail_media_source_tabs">标签页</string>
+    <string name="tooldetail_media_source_mixed">混合</string>
+    <string name="tooldetail_search_group">Brave 搜索</string>
+    <string name="tooldetail_search_key_label">Brave API 密钥</string>
+    <string name="tooldetail_search_key_hint">在 api-dashboard.search.brave.com 获取，每月有免费额度</string>
+    <string name="tooldetail_search_info">网页搜索和图片搜索共用这里的所有设置，它们搜索整个网络。Brave 套餐每月提供约一千次搜索的免费额度。Brave 要求注明来源，因此面板会显示“via Brave”。</string>
+    <string name="tooldetail_tavily_key_label">Tavily API 密钥</string>
+    <string name="tooldetail_tavily_key_hint">在 app.tavily.com 获取，每月 1,000 个免费额度</string>
+    <string name="tooldetail_ocr_engine_info_paddle">“自动”会在一次性下载 21 MB 后，使用设备端的 PaddleOCR 识别中文、日文和拉丁字母文字（例如英文或法文）。其他文字只能使用“在线模型”识别。</string>
+    <string name="tooldetail_ocr_packs_info_paddle">PaddleOCR 需要在设备上有其数据后才能识别：所有支持的语言共用一次 21 MB 的下载，即 PaddleOCR 项目的 PP-OCRv5 模型。也可以直接在扫描器中下载。</string>
+    <string name="tooldetail_crypto_remove_desc">移除 %1$s</string>
+    <string name="tooldetail_rate_fallback_subtitle">第一个来源失败时改用其余来源</string>
+    <string name="tooldetail_rate_source_er_api">ExchangeRate-API</string>
+    <string name="tooldetail_rate_source_frankfurter">Frankfurter</string>
+    <string name="tooldetail_rate_source_coinbase">Coinbase</string>
+    <string name="tooldetail_rate_source_currency_api">currency-api</string>
+    <string name="tooldetail_rate_source_coingecko">CoinGecko</string>
+    <string name="tooldetail_notes_bar_order_title">格式栏顺序</string>
+    <string name="tooldetail_translate_instance_group">LibreTranslate 服务器</string>
+    <string name="tooldetail_translate_instance_info">此版本使用 LibreTranslate 进行翻译，这是可以自行部署的自由软件。请输入您信任的实例地址。</string>
+    <string name="tooldetail_translate_instance_label">服务器地址</string>
+    <string name="tooldetail_translate_instance_hint">https://libretranslate.example.org</string>
+    <string name="tooldetail_translate_instance_key_label">API 密钥（可选）</string>
+    <string name="tooldetail_translate_instance_key_hint">仅当实例要求时才需要</string>
+    <string name="tooldetail_search_instance_label">SearXNG 实例</string>
+    <string name="tooldetail_search_instance_hint">https://searx.example.org</string>
+    <string name="tooldetail_media_wiki_group">媒体来源</string>
+    <string name="tooldetail_media_wiki_info">GIF 来自 Wikimedia Commons，其收藏以教育内容为主，而非表情反应类。留空则使用 Commons，或填写另一个 MediaWiki 地址。</string>
+    <string name="tooldetail_media_wiki_label">MediaWiki 地址</string>
+    <string name="tooldetail_media_wiki_hint">https://commons.wikimedia.org</string>
+    <string name="tools_file_manager_subtitle">工具在键盘内选择文件。关闭时，打开 Android 的文件选择器</string>
+    <string name="tools_file_manager_info">当工具需要文件时，您可以在键盘内的文件列表中选择。关闭此项后，工具会打开 Android 自带的文件选择器。此设置默认开启。</string>
+    <string name="top_bar_page_undo_title">每个页面上的撤销</string>
+    <string name="top_bar_page_undo_subtitle">在页面上做出更改后出现的历史按钮</string>
+    <string name="top_bar_page_undo_info">在设置页面上做出更改后，其顶栏的星标旁会出现一个历史按钮。它会把页面恢复到您打开时的状态，撤回该页面在前台期间所做的每项更改。它不属于上面那些按钮：只在有更改后出现，并且只针对该页面。关闭此项后它永远不会出现。更改仍保存在更改历史中，您仍可在“备份与恢复 › 撤销和还原点”中撤销。</string>
+    <string name="typing_group_spacebar_title">空格键手势</string>
+    <string name="typing_large_next_words_choice_info">前五个模型从这里下载。之后是手机上 AI 聊天中已有的 GGUF 模型（每个最大 <xliff:g id="size" example="600 MB">%1$s</xliff:g>），以及您在下方导入的模型。它们不会被复制，因此在 AI 聊天中删除的模型在这里也会消失。聊天模型可能比前五个更慢或更不准确，有些甚至完全无法预测词语，下方的行会说明哪个不能用。模型越大，占用的内存和电量越多；如果占用过多，Android 可能会关闭键盘。</string>
+    <string name="typing_auto_capitalize_part_marks_title">开始新片段的符号</string>
+    <string name="typing_auto_capitalize_part_marks_hint">在这些符号之后 Shift 都会开启。您可以添加自己的符号，例如 | 或 •，它们在任何位置都有效。添加数字后，数字后面的字母会大写，因此 4k 会变成 4K。清空此框即可恢复为 - _ / \\ &amp; +</string>
+    <string name="typing_auto_capitalize_any_field_info">应用会告诉键盘它的哪些输入框需要大写，但很多应用从不说明，这些输入框就会保持小写。开启后，除电子邮件地址、网址和密码框保持小写外，每个文本框都会使用句首大写，搜索框也包括在内。要求全部大写或每个单词首字母大写的输入框仍按其要求处理。</string>
+    <string name="typing_capitals_apps_info">应用会决定其哪些输入框需要大写，有些还会要求每个单词首字母大写。在此添加应用即可由您替它决定：设为“仅句首大写”时，Shift 只在句首开启；设为“不大写”时，Shift 在该应用中不会自动开启，建议和更正也都以小写给出，人名也不例外。您自己输入的大写会保留，您选择保留大写的词也会保留。点按应用可在两者之间切换。</string>
+    <string name="typing_auto_capitalize_info">Shift 会在文本框开头，以及句末标点（. ! ? ।）之后自动开启。这只发生在要求句首大写的输入框中，并且只适用于有大小写之分的文字，即拉丁字母、西里尔字母、希腊字母和亚美尼亚字母。孟加拉语或其他没有大小写的文字不受影响。键盘从不自动更改大写锁定。\n\nNASA、Monday 和 I 等词的大写不是来自此设置，而是来自“自动更正”下的“使用词表中的大写”。</string>
+    <string name="typing_dot_endings_title">合并网址和文件后缀</string>
+    <string name="typing_dot_endings_subtitle">\"google. com\" 会变成 \"google.com\"</string>
+    <string name="typing_dot_endings_info">句号后的空格会在键盘判断出是句子还是地址之前先插入。如果您接下来输入的词是域名后缀或文件扩展名，例如 com、org、pdf 或 txt，这个空格会被去掉。在某种语言中同时也是单词或聊天缩写的后缀（es、de、gg、tv 等）从不合并，您所用的其他语言词表中收录的词也不合并。紧接着按一次退格即可恢复空格。如果您习惯以小写开始句子，而键盘仍合并了您想要的词，请关闭此项。</string>
+    <string name="typing_address_bar_dot_joins_title">在地址栏中合并句号前的词</string>
+    <string name="typing_address_bar_dot_joins_subtitle">在浏览器地址栏中，在几个词之后输入句号会去掉它们之间的空格</string>
+    <string name="typing_address_bar_dot_joins_info">浏览器地址栏同时是搜索框和网址框。开启此项后，当地址栏中只有以单个空格分隔的词时，在末尾输入句号会先去掉这些空格，因此输入 chrome、web、store 再加句号，就会得到 \"chromewebstore.\"，然后可以继续输入地址。词之间有其他符号、光标后有文字，或句号不是在末尾输入的情况都不受影响。此设置默认关闭，因为搜索内容也可能以句号结尾。</string>
+    <string name="typing_next_key_space_subtitle">只有在后面还有文字时，才在建议、滑行词或标点之后添加空格</string>
+    <string name="typing_space_before_paste_title">粘贴前加空格</string>
+    <string name="typing_space_before_paste_subtitle">在单词和紧接其后粘贴的文字之间加一个空格</string>
+    <string name="typing_space_before_paste_info">开启此项后，紧接在单词后面粘贴的文字前会加一个空格，因此在 \"Text\" 后粘贴 \"Paste\" 会得到 \"Text Paste\" 而不是 \"TextPaste\"。只有当光标紧跟在字母或数字之后，且粘贴的文字以字母或数字开头时才会这样，因此在空格、括号或 @ 之后粘贴会原样插入。适用于粘贴键和粘贴工具、粘贴标签以及剪贴板面板中的剪贴内容。密码框、地址栏和电子邮件输入框不受影响。此设置默认关闭。</string>
+    <string name="typing_next_key_space_info">开启此项后，从建议栏选择或滑行输入的词后面不会立即加空格；开启“标点后自动加空格”时，标点也是如此。在您输入字母或数字，或选择、滑行输入下一个词时才加入空格，因此您输入内容的末尾不会残留空格，这对文件名和会保留末尾空格的应用很有帮助。接下来输入的句号、逗号或其他符号会直接紧贴单词。接下来输入的空格就是那个空格本身，回车、退格或移动光标则会取消它。此设置默认关闭，此时空格会立即插入。仅在“选择建议后添加空格”、“滑行输入的词后添加空格”或“标点后自动加空格”开启时使用。</string>
+    <string name="typing_smart_punctuation_question_words_title">您的疑问词</string>
+    <string name="typing_smart_punctuation_question_words_hint">句子中包含其中某个词时，按键上会显示 ?，适用于任何语言。用空格分隔，例如 kya kyun kahan</string>
+    <string name="typing_continue_lists_info">此设置默认关闭。开启后，在以列表符号开头的行上按回车，下一行会以下一个符号开头：- * + 和 • 保持不变，1. 和 1) 会以原有的数字写法递增，因此 ১. 之后是 ২.，任务框如 - [x] 或 ☐ 会延续为空框。符号前的缩进会保留。在符号后没有内容的项上按回车会结束列表：去掉该符号且不再换行。数字最多三位，因此以年份开头的行不受影响。只有回车用于换行的输入框才适用；按回车即发送的聊天框照常发送，在那里按 Shift+回车即可生成列表行。密码框、电子邮件输入框、网址和数字键盘不受影响。</string>
+    <string name="typing_contact_emails_subtitle">在普通文字中，在词语之后提供联系人的邮箱地址</string>
+    <string name="typing_contact_emails_info">在普通文字中，输入联系人邮箱地址的至少三个字母，例如 \"john\"，键盘会在建议栏中两个最佳词之后提供完整地址（john.doe@gmail.com），因此您正在输入的人名或词语总是排在前面，空格键也从不输出地址。电子邮件输入框在下方有单独的开关。键盘只把地址读入内存，不存储也不发送任何内容，自动更正也从不修改它们。此设置需要通讯录权限。</string>
+    <string name="typing_contact_emails_in_email_fields_title">电子邮件输入框中的联系人邮箱</string>
+    <string name="typing_contact_emails_in_email_fields_subtitle">在要求填写邮箱的输入框中补全联系人地址</string>
+    <string name="typing_contact_emails_in_email_fields_info">在要求填写邮箱地址的输入框中，输入联系人地址的两个字母，建议栏就会提供完整地址。电子邮件输入框通常会让键盘隐藏建议栏；这些补全仍会显示，其他建议则保持隐藏。无论“建议联系人邮箱”是否开启都有效，因此您可以只在电子邮件输入框中使用联系人地址。此设置需要通讯录权限。</string>
+    <string name="typing_in_addresses_title">网址内的建议</string>
+    <string name="typing_in_addresses_subtitle">为您正在输入的链接部分提供词语，例如 example.com/sear 中的 sear</string>
+    <string name="typing_in_addresses_info">当光标位于网址或邮箱地址中时，建议栏通常会清空，因为地址的大部分都不是词语。开启此项后，在任何输入框和浏览器地址栏中，都会为您在那里输入的字母提供词语建议。您输入的部分仍不会被更正或学习。</string>
+    <string name="typing_smart_note_lines_subtitle">输入笔记中某行的几个词，建议栏就会提供该行，接着提供下一行</string>
+    <string name="typing_smart_note_lines_info">输入您某条笔记中一行里的几个词，建议栏就会提供整行内容。这些词可以是该行开头的词，也可以是中间的词，但必须位于输入框中一行的开头。点按后该行即被插入，建议栏接着提供笔记的下一行，因此引文、诗歌或操作步骤可以一行一行地输入。自己输完整行或在其后按回车，也会提供下一行。您可以从任意一行开始，不必从第一行开始。至少需要十个字符和两个词（不计大小写和空格），因此在聊天中输入的短词绝不会调出笔记中的行。“更多行选项”可以放宽这些条件，并加入您的剪贴内容。加锁的笔记、已归档的笔记和回收站中的内容从不读取。默认关闭。</string>
+    <string name="typing_smart_note_line_marks_hint">依次输入这些符号，例如 .;! 表示三个符号。每个字符各自是一个符号，它们之间的空格不计。符号只有在空格或行尾之前才表示一行结束，因此 wmkeyboard.pages 和 tl;dr 会保持完整。每个列表项始终是一行。</string>
+    <string name="typing_smart_note_line_extras_info">按下您想要的每一项。“同时读取剪贴内容”会在笔记的行之后提供您文字剪贴中的行，标签上的历史按钮会在剪贴板中显示该剪贴内容。它会先读取您置顶的剪贴内容和您自己剪贴板中的内容，然后读取最新的。它从不读取标记为敏感的剪贴内容，手机锁定时不读取任何剪贴内容，无痕模式下也不读取，除非您开启“无痕模式下也使用”。“选择行”会在标签上放一个按钮，列出笔记或剪贴内容的每一行。按某一行即可在此输入它，例如您只记得后面某一行时可以选第一行，标签随后会从该行继续。“一个词就够”会在输入一个至少十个字符的词（例如 right_chevron）后也提供行。“8 个字符就够”则在输入八个字符而非十个后提供。两个词之间的空格也计入，因此 wmk bugs 是八个字符。求和、日期等其他答案会排在通过这种方式得到的行之前。以上各项默认均关闭。</string>
+    <string name="typing_otp_redacted_subtitle_shizuku">Android 15 及更高版本会对此类应用隐藏通知中的验证码，因此无法显示验证码标签。请从通知中复制验证码，键盘就会从那里提供它。如需解除限制，请在“隐私 › 权限”中设置 Shizuku 或 root，或点按以复制一条可在电脑上运行的 adb 命令</string>
+    <string name="typing_otp_redacted_subtitle_shell">Android 15 及更高版本会对此类应用隐藏通知中的验证码，因此无法显示验证码标签。点按以允许键盘通过 Shizuku 或 root 读取它们</string>
+    <string name="typing_otp_redacted_unblocked">完成。下一个收到的验证码会显示为标签</string>
+    <string name="typing_glide_picker_info">有些滑行没有唯一正确的答案。在固定的孟加拉语布局中，字母 ক 和 খ 共用一个键，因此一个词和它的送气音孪生词的滑行轨迹完全相同；在任何布局上，匆忙的滑行也可能同样符合两个词。遇到这种情况时，请保持手指按住并静止片刻：最接近的几个词会出现在指尖正上方。滑到其中一个上并抬起即可输入。不选择直接抬起，键盘会像往常一样输入它的最佳猜测，无论哪种方式这些词都会保留在建议栏上。词语出现后，滑向某个词不会改变这次滑行。向下滑离这些词并抬起，则什么都不输入。如果想继续滑行同一个词，请在不碰到任何词的情况下横向滑动超过一个键的距离：这些词会消失，再次停住时又会出现。一个词与其双写字母形式（例如 to 和 too）始终视为不明确。下方的设置决定键盘需要多确定、需要按住多久以及提供多少个词。</string>
+    <string name="typing_glide_checkup_info">滑行输入背后有两个数值取决于您写的内容而不是键盘本身：滑行可以使用多少词典词汇作答，以及词语的常用程度相对于您画出的轨迹占多大权重。“检查”会根据您自己的滑行找出合适的值。测量期间，您滑行的每个词都会在后台用几个候选值重新识别，只保留识别出的词，从不保留轨迹。滑行 30 次后，它会一次提出一项更改，说明在您自己的滑行中它能多识别对多少个，并让您应用。再滑行 40 次后，它会比较更改前后您更正滑行词的频率，并让您选择保留或撤销。如果在此期间您手动设置过某个值，则不会在其上应用或撤销更改。</string>
+    <string name="typing_glide_library_missing">未导入。本机需要 %1$s 版本的 libjni_latinime.so</string>
+    <string name="typing_glide_library_imported">已导入。下次滑行时加载</string>
+    <string name="typing_glide_library_loaded">已加载</string>
+    <string name="typing_glide_library_removed">已移除。滑行输入现在使用内置解码器。Android 无法卸载该库，因此它会留在内存中直到键盘重启</string>
+    <string name="typing_glide_library_failed_changed">该文件已不是导入时的版本。请重新导入</string>
+    <string name="typing_glide_library_failed_crashed">手势库启动时键盘关闭了，因此已将其停用。请重试或移除它</string>
+    <string name="typing_glide_library_failed_load">Android 无法加载手势库：%1$s</string>
+    <string name="typing_glide_library_import">导入</string>
+    <string name="typing_glide_library_replace">替换</string>
+    <string name="typing_glide_library_retry">重试</string>
+    <string name="typing_glide_library_result_installed">已导入。滑行即可开始使用。如果之前已在使用某个手势库，新文件会在键盘重启后生效</string>
+    <string name="typing_glide_library_result_other_abi">这是 %1$s 版本，本机需要 %2$s 版本</string>
+    <string name="typing_glide_library_result_unknown">不是此键盘认识的版本。它只加载 HeliBoard 接受的那些确切的 libjni_latinime.so 版本，并通过 SHA-256 校验</string>
+    <string name="typing_glide_library_result_error">无法读取文件：%1$s</string>
+    <string name="typing_glide_library_remove_subtitle">删除该文件及为其生成的词典</string>
+    <string name="typing_glide_library_remove">移除</string>
+    <string name="typing_glide_library_remove_confirm">要删除导入的手势库及其词典吗？滑行输入会立即恢复使用内置解码器。已在使用的库会留在内存中直到键盘重启。</string>
+    <string name="typing_glide_language_radii_info">某种语言可以使用自己的滑行半径来替代上面三个，例如在按键紧密排列的日语假名 JIS 布局上使用更窄的路径，而英语保持宽松。请在“语言”中该语言的页面上设置。该语言未设置的半径沿用上面的值。拥有自己半径的语言会列在此行下方。</string>
+    <string name="typing_shift_backspace_forward_subtitle">点按或按住 Shift 后再按退格，即可删除光标后的字符</string>
+    <string name="typing_shift_backspace_forward_info">开启此项后，点按 Shift 之后按下的退格会删除光标后的字符，而不是光标前的。按住退格则会一直向后删除直到抬起。这次按键会用掉 Shift，因此下一次退格恢复正常。也可以用另一根手指一直按住 Shift：在松开 Shift 之前，每次退格（无论点按还是按住）都会向后删除。\n\n只有您自己按下的 Shift 才算数。大写锁定以及键盘在句首自动开启的大写不会改变退格的行为。默认关闭。</string>
+    <string name="typing_hw_follow_layout_info">实体键盘上的每个字母键都会输入键盘当前布局中相同位置的字母：Q 输入顶行的第一个字母，A 输入中间行的第一个字母，以此类推。用 Ctrl+空格 或 Ctrl+Shift 切换语言时，按键也随之切换。适用于键盘只能输入系统语言的平板，例如华为 MatePad 键盘。字母旁的标点键也跟随布局，如果布局有自己的数字行，数字键也会跟随。在布局中没有对应位置的数字或符号键，会输入美式键盘上印着的字符。\n\n带 Ctrl 或 Alt 的快捷键保持手机自己的布局，AltGr 也是如此。在您制作或导入的布局上，按 AltGr 加上手机布局中没有对应内容的键，会输入该键长按弹出菜单中的第一个字符，Shift+AltGr 则输入其大写或第二个字符。默认关闭。</string>
+    <string name="typing_synonym_sources_subtitle">词语菜单查找同义词的来源及顺序</string>
+    <string name="update_source_github">GitHub</string>
+    <string name="update_source_fdroid">F-Droid</string>
+    <string name="update_card_ready_body_self">下载已校验完毕，可以安装。安装会关闭应用并重启键盘，因此请先完成正在输入的内容。首次更新时 Android 会要求您确认。</string>
+    <string name="update_card_installing_body_self">接下来由 Android 处理。应用会关闭，更新完成后您可以重新打开。</string>
+    <string name="update_action_download">下载</string>
+    <string name="update_action_open_source">打开 <xliff:g id="source" example="F-Droid">%1$s</xliff:g></string>
+    <string name="update_row_available_subtitle_external"><xliff:g id="source" example="F-Droid">%2$s</xliff:g> 上已有版本 <xliff:g id="version" example="0.5.3">%1$s</xliff:g></string>
+    <string name="update_notify_downloading_title">正在下载更新</string>
+    <string name="update_notify_ready_title">更新已可安装</string>
+    <string name="update_notify_ready_body">点按以安装。键盘会重启。</string>
+    <string name="update_notify_failed_title">更新未完成</string>
+    <string name="vocab_pack_translations_caption">翻译</string>
+    <string name="vocab_list_save_error">无法保存列表。请确认手机有可用空间，然后重试。</string>
+    <string name="vocab_word_origin_label">词源</string>
+    <string name="vocab_word_mnemonic_label">助记</string>
+    <string name="voice_engine_subtitle">键盘将语音转换为文字的方式</string>
+    <string name="voice_engine_system_desc">速度快，说话时就会显示文字。取决于您的设备及其支持的语言</string>
+    <string name="voice_engine_whisper_desc">在您的设备上运行，不向任何地方发送音频。每句话在您停顿后出现</string>
+    <string name="voice_engine_whistle_desc">在您的设备上运行的单个 17 MB 快速模型，支持英语、德语、法语、西班牙语、意大利语、荷兰语和波兰语。其他语言使用系统识别器</string>
+    <string name="voice_engine_asr4all_desc">仅支持英语，在您的设备上运行。说话时就会写出文字，并带有标点和大写。其他语言使用系统识别器</string>
+    <string name="voice_engine_parakeet_desc">在您的设备上支持 25 种欧洲语言，由模型自动区分。大型模型，适合较新的手机。每句话在您停顿后出现</string>
+    <string name="voice_engine_moonshine_desc">在您设备上运行的小巧快速的英语模型。每句话在您停顿后出现。其他语言使用系统识别器</string>
+    <string name="voice_engine_server_desc">把每句话发送到您自己运行的服务器，更省电。每句话在您停顿后出现</string>
+    <string name="voice_silence_stop_info">离线 Whisper 和转写服务器会录制整段音频，因此麦克风会一直开着，直到您按下它，或录音达到“最长片段”所设的时长。在这里设置停顿时长后，只要您说过话并安静了这么久，录音就会自动结束。Asr4All、Sherpa、Omnilingual、Vosk 和 Parakeet 通过“句末检测器”识别停顿。关闭“持续聆听”时，这也会结束听写，您无需再去按麦克风。系统识别器会在其自身的停顿后停止，并忽略此设置。默认关闭。</string>
+    <string name="voice_server_url_hint">例如 http://192.168.1.10:8000/v1。键盘会加上 /audio/transcriptions</string>
+    <string name="voice_server_model_hint">可选。例如 Systran/faster-whisper-small 或 whisper-large-v3-turbo</string>
+    <string name="voice_strip_close_done_title">听写结束时关闭紧凑栏</string>
+    <string name="voice_strip_close_done_subtitle">无需点按关闭按钮即可恢复建议栏</string>
+    <string name="voice_strip_close_done_info">开启此项后，当一次听写结束并把文字写入输入框时，按键上方的紧凑栏会自动关闭：包括您点按麦克风停止、停止说话的时长达到“静音后结束听写”的设置，或按键停止了麦克风。建议栏会立即恢复，就像您点按了关闭按钮一样，紧凑栏的撤销按钮也会一起消失。因出错而结束的听写会保留紧凑栏以显示错误。关闭此项后，紧凑栏会保留，麦克风随时准备听下一句。此设置默认关闭。</string>
+    <string name="voice_panel_marks_label">语音面板上的标点键</string>
+    <string name="voice_panel_marks_hint">最多六个符号，以空格分隔，例如 . , ¿ ? ¡ ! 留空则使用您键盘语言的标点</string>
+    <string name="voice_suppress_punctuation_title">不加标点</string>
+    <string name="voice_suppress_punctuation_subtitle">去掉识别器自动添加的句号、逗号和问号</string>
+    <string name="voice_suppress_punctuation_info">有些识别器会自行给每句话加标点，Google 的识别器在印地语等语言中即使您没有停顿也会加。开启此项后，键盘会在所有文字中去掉每句话里的句号、逗号、问号、感叹号、冒号和分号，并且不运行“添加标点和大写”。数字或网址中的句点会保留，因此 3.5 和 example.com 保持完整。通过“口述标点”说出名称的标点，如果识别器以词语形式传来，仍会插入；识别器已经转成符号的则会和其他标点一起被去掉。默认关闭。</string>
+    <string name="speech_kokoro_info">Kokoro 只需一次下载，即可在手机上用自然的声音朗读英语、西班牙语、法语、意大利语、巴西葡萄牙语和普通话，比下方的 MMS 声音更逼真。下载后，这些语言会优先由它朗读。在较新的手机上，每句话的生成时间约等于朗读时间，旧手机上会更久。在英语中，它不认识的词（例如不常见的人名）会被跳过；数字会先被拼写出来。该模型采用 Apache-2.0 许可。</string>
+    <string name="speech_kokoro_ready">已下载。可离线朗读其支持的语言</string>
+    <!-- [/siya-custom] -->
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Translations a person wrote or checked. tools/i18n/pull-play-translations.py
+     never writes these keys into strings.xml beside this file, so a Play pull
+     keeps them. A key here must not also be in that strings.xml: a resource
+     declared twice fails the build. -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- [siya-custom] hand translations of strings missing from zh-rCN -->
+    <string name="core_tools_unit_centilitre_label">厘升</string>
+    <string name="core_tools_clock_full_screen_lost_title">闹钟无法点亮锁屏</string>
+    <string name="core_tools_clock_full_screen_lost_text">Android 在更新时关闭了 WM 键盘的“全屏通知”权限。在重新开启之前，响铃的闹钟只会显示为通知。点按以重新开启。</string>
+    <string name="core_tools_clock_full_screen_allow">允许</string>
+    <string name="core_tools_provider_metasearch_desc">键盘自带的搜索。它会同时查询 Mwmbl、Marginalia、Wikipedia 和 Wiby，并在您的手机上合并结果。图片来自 Wikimedia Commons，Commons 无响应时来自 Openverse。无需密钥，也无需设置。</string>
+    <!-- [/siya-custom] -->
+</resources>

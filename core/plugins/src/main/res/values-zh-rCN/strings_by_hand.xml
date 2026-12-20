@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Translations a person wrote or checked. tools/i18n/pull-play-translations.py
+     never writes these keys into strings.xml beside this file, so a Play pull
+     keeps them. A key here must not also be in that strings.xml: a resource
+     declared twice fails the build. -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- [siya-custom] hand translations of strings missing from zh-rCN -->
+    <string name="core_plugins_error_needs_grant">此插件需要一项您尚未开启的权限：%1$s</string>
+    <string name="core_plugins_error_risky_off">所有插件的高风险权限都已关闭。</string>
+    <string name="core_plugins_error_protected_field">插件无法读取或修改密码框，也无法读取或修改无痕模式下的文字。</string>
+    <string name="core_plugins_error_data_saver">流量节省已开启，因此插件无法使用网络。</string>
+    <string name="core_plugins_error_host_not_listed">不允许此插件连接到 %1$s。</string>
+    <string name="core_plugins_ui_back">返回</string>
+    <string name="core_plugins_ui_access_mark">此插件可以使用网络或读取文字</string>
+    <!-- [/siya-custom] -->
+</resources>

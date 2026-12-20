@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Translations a person wrote or checked. tools/i18n/pull-play-translations.py
+     never writes these keys into strings.xml beside this file, so a Play pull
+     keeps them. A key here must not also be in that strings.xml: a resource
+     declared twice fails the build. -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <!-- [siya-custom] hand translations of strings missing from zh-rCN -->
+    <string name="core_intel_llm_llama_consent_needed">GGUF 模型需要 llama.cpp 组件，但功能库下载已关闭。请在“设置 › 隐私 › 下载功能库”中开启。</string>
+    <string name="core_intel_llm_litert_consent_needed">此模型需要 LiteRT-LM 组件，但功能库下载已关闭。请在“设置 › 隐私 › 下载功能库”中开启。</string>
+    <string name="core_intel_llm_litert_import_needed">此模型需要 LiteRT-LM 组件，而此离线版本无法下载它。更新可能会将其替换为更新的版本。请获取此版本对应的文件，并在“设置 › 隐私 › 功能库”中导入。也可以从同一发布页面安装标准版本覆盖此版本，标准版本会自行下载。您的设置和学习到的词语都会保留。</string>
+    <string name="core_intel_llm_llama_import_needed">GGUF 模型需要 llama.cpp 组件，而此离线版本无法下载它。请获取后在“设置 › 隐私 › 功能库”中导入。也可以从同一发布页面安装标准版本覆盖此版本，标准版本会自行下载。您的设置和学习到的词语都会保留。</string>
+    <string name="core_intel_handwriting_zinnia_import_needed">中文和日文手写需要 zinnia 组件，而此离线版本无法下载它。请获取后在“设置 › 隐私 › 功能库”中导入。也可以从同一发布页面安装标准版本覆盖此版本，标准版本会自行下载。您的设置和学习到的词语都会保留。</string>
+    <string name="core_intel_handwriting_zinnia_consent_needed">中文和日文手写需要 zinnia 组件，但功能库下载已关闭。请在“设置 › 隐私 › 下载功能库”中开启。</string>
+    <string name="core_intel_handwriting_inkocr_import_needed">此语言的手写需要“贴纸生成器”组件（MNN），而此离线版本无法下载它。请获取后在“设置 › 隐私 › 功能库”中导入。也可以从同一发布页面安装标准版本覆盖此版本，标准版本会自行下载。您的设置和学习到的词语都会保留。</string>
+    <string name="core_intel_handwriting_inkocr_consent_needed">此语言的手写需要“贴纸生成器”组件（MNN），但功能库下载已关闭。请在“设置 › 隐私 › 下载功能库”中开启。</string>
+    <string name="core_intel_llm_library_failed_online">键盘的 AI 组件未能下载。请检查网络连接。</string>
+    <string name="core_intel_llm_library_failed_where">现在正在重新下载。“设置 › 关于 › 功能库”中会显示进度，并提供“重试”按钮。</string>
+    <!-- [/siya-custom] -->
+</resources>

@@ -29467,7 +29467,7 @@ class SettingsRepository(private val context: Context) {
 
     /** The RIME schema [method] types through; null goes back to the default. */
     suspend fun setRimeSchema(method: String, schemaId: String?) = editPrefs { p ->
-        val kept = (p[RIME_SCHEMAS] ?: emptySet()).filterNot { it.substringBefore('=') == method }.toSet()
+        val kept = (p[RIME_SCHEMAS] ?: storedDefaults.cjk.rimeSchemas.map { "${it.key}=${it.value}" }.toSet()).filterNot { it.substringBefore('=') == method }.toSet() // [siya-custom] keep the other default schema
         p[RIME_SCHEMAS] = if (schemaId == null) kept else kept + "$method=$schemaId"
     }
 
