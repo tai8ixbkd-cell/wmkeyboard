@@ -1,7 +1,7 @@
 # WM 键盘（定制）— 修改说明
 
 - 包名：`com.wasimaster.wmkeyboard.siya`（与官方版可同时安装，互不覆盖）
-- 应用名：WM键盘（定制）
+- 应用名：私人键盘（桌面图标名与系统“键盘选择”里的输入法名均为此名，所有语言）
 - 基于上游 WM Keyboard 0.6.9 (versionCode 52)，构建变体 `intlFast`（arm64-v8a，release 签名，不跑 R8）
 - 签名：`keystore/siya-release.jks`（别名 siya）。以后更新必须用同一把密钥签名，否则无法覆盖安装。
 - 代码分支：`custom/` 仓库的 `siya-custom` 分支。所有改动处都带 `[siya-custom]` 标记，`SIYA_DEFAULTS.md` 列出了每个默认值所在的文件。
@@ -10,7 +10,7 @@
 
 ## 状态总览
 
-APK：`out/WMKeyboard-siya.apk`（约 307 MiB / 322,072,791 字节，arm64-v8a，v2 签名，`apksigner verify` 通过；`aapt2 dump badging`：包名 `com.wasimaster.wmkeyboard.siya`，标签 `WM键盘（定制）`，versionCode 520 / versionName 0.6.9，minSdk 24）。
+APK：`out/WMKeyboard-siya.apk`（约 307 MiB / 322,072,791 字节，arm64-v8a，v2 签名，`apksigner verify` 通过；`aapt2 dump badging`：包名 `com.wasimaster.wmkeyboard.siya`，标签 `私人键盘`，versionCode 520 / versionName 0.6.9，minSdk 24）。
 
 | 项 | 内容 | 状态 |
 |---|---|---|
@@ -96,7 +96,7 @@ APK：`out/WMKeyboard-siya.apk`（约 307 MiB / 322,072,791 字节，arm64-v8a�
 
 ## 其他
 
-- 包名改为 `com.wasimaster.wmkeyboard.siya`，应用名改为“WM键盘（定制）”（所有语言的 `app_name`）。
+- 包名改为 `com.wasimaster.wmkeyboard.siya`，应用名改为“私人键盘”（所有语言的 `app_name`）。
 - 上游源码一行编译修复：`BrowserController.kt` 中 `openInTab(..., incognito = false)` 改为 `incognitoAsked = false`（上游参数已改名）。
 
 - 体积说明：`intlFast` 变体不跑 R8、不压缩资源，`resources.arsc` 单独就有约 145 MB（含全部语言），所以 APK 约 307 MiB；安装后占用空间较大但不影响使用。若需要小体积，可改编 `intlRelease`（需 R8，构建机内存 7 GB 下大概率跑不动）。
