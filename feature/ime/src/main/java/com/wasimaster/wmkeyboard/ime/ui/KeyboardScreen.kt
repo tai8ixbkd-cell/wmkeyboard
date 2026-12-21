@@ -30135,6 +30135,19 @@ private fun numericPadActive(state: KeyboardUiState): Boolean =
 
 private fun String.isSingleDigit(): Boolean = length == 1 && this[0].isDigit()
 
+/**
+ * [siya-custom] A key of the custom Chinese 9-key board (2–9): it types its
+ * digit, keeps its popup as laid out, and that popup is the digit followed by
+ * the key's letters (`5 j k l`). Only such keys get the fixed popup look and
+ * hold-to-select above; every other key follows the settings.
+ */
+internal fun Key.isSiyaT9DigitHold(): Boolean {
+    val digit = output ?: return false
+    return holdAsLaidOut && action == KeyAction.Text && digit.length == 1 && digit[0] in '2'..'9' &&
+        longPress.size > 1 && longPress.first() == digit &&
+        longPress.drop(1).all { it.length == 1 && it[0].isLetter() }
+}
+
 /** The shifted symbol over each digit of a US number row, indexed by the digit. */
 private const val NumberRowSymbols = ")!@#\$%^&*("
 
@@ -31550,7 +31563,9 @@ internal fun KeyButton(
     val restGate = LocalRestGate.current
     // The ?123 chords (#754): this key may be the held ?123 or the tapped key.
     val chordGate = LocalChordGate.current
-    val holdToSelect = settings.popup.alternatesHoldToSelect
+    // [siya-custom] The 9-key digit holds (2–9) always choose with the holding
+    // finger: hold and let go types the digit, a slide picks a letter.
+    val holdToSelect = settings.popup.alternatesHoldToSelect || key.isSiyaT9DigitHold()
     // Assigned rather than passed down: the gesture handlers take the hold and
     // nothing else, and this closes over the key and the callbacks as they are
     // now instead of as they were when the hold was remembered. The entry order
@@ -32896,7 +32911,10 @@ private fun AlternatesPopup(
 ) {
     val kb = LocalKbTheme.current
     val configuration = LocalConfiguration.current
-    val classic = popup.alternatesClassic
+    // [siya-custom] A 9-key digit hold is always one centred row (k 5 j l):
+    // its look does not follow the classic / centred popup settings.
+    val siyaT9 = key.isSiyaT9DigitHold()
+    val classic = popup.alternatesClassic && !siyaT9
     hold?.classic = classic
     val fontScale = popup.alternatesFontScale
     val entryPadding = popup.alternatesPaddingDp.dp
@@ -32939,7 +32957,7 @@ private fun AlternatesPopup(
     // popup is up: the one-sided popup is the one that keeps its first entry
     // over the key there.
     val centredFits = remember { mutableStateOf(true) }
-    val centred = popup.alternatesCentred && !classic && centredFits.value
+    val centred = (popup.alternatesCentred || siyaT9) && !classic && centredFits.value
     // Classic: placed where the key is, as before #532.
     val firstAt = firstEntry.value.takeIf { !classic }
     // For a key drawn away from its layout ([DrawnShift]) the popup goes

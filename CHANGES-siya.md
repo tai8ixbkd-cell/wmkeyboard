@@ -10,8 +10,8 @@
 
 ## 状态总览
 
-APK：`out/WMKeyboard-siya.apk`（约 307 MiB / 321,946,160 字节，sha256 b63e4e26…224e，arm64-v8a，v2 签名（同一把 siya 密钥），`apksigner verify` 通过；`aapt2 dump badging`：包名 `com.wasimaster.wmkeyboard.siya`，标签 `私人键盘`，versionCode 520 / versionName 0.6.9，minSdk 24，权限 51 项）。
-（2026-12-21 第三版：网络审计 + 九宫格长按修正，见 j、a；上一版保留为 `out/WMKeyboard-siya-v2.apk`，更早的为 `-v1`。同一签名密钥，可直接覆盖安装。）
+APK：`out/WMKeyboard-siya.apk`（约 307 MiB / 321,946,160 字节，sha256 29705f95…a532，arm64-v8a，v2 签名（同一把 siya 密钥），`apksigner verify` 通过；`aapt2 dump badging`：包名 `com.wasimaster.wmkeyboard.siya`，标签 `私人键盘`，versionCode 520 / versionName 0.6.9，minSdk 24，权限 51 项）。
+（2026-12-21 第四版：九宫格长按弹出行补回数字并固定为默认项，见 a；第三版保留为 `out/WMKeyboard-siya-v3.apk`，更早的为 `-v2`、`-v1`。同一签名密钥，可直接覆盖安装。）
 
 | 项 | 内容 | 状态 |
 |---|---|---|
@@ -34,6 +34,7 @@ APK：`out/WMKeyboard-siya.apk`（约 307 MiB / 321,946,160 字节，sha256 b63e
 - 作用：全新安装后启用的键盘为「中文 九宫格拼音（定制）」和「English QWERTY」两个，九宫格排第一，打开键盘即是九宫格。中文语言下九宫格布局排在全拼前面。
 - 九宫格布局：左侧拼音列（长按出中文标点），`分词 ABC DEF ⌫` / `GHI JKL MNO` / `PQRS TUV WXYZ`；底行 `中/En · 符 · 123 · 空格 · ⏎`。
 - 2–9 键（2026-12-21 改）：**点按** = 正常九宫格拼音；**长按** = 在键的上方弹出一行（数字 + 该键字母），数字预先选中——按住不动松手就上屏数字；按住后**左右滑**选字母、松手上屏该字母。不再有上/左/右“轻扫”出字母（已删掉 flick），也没有上下方向。弹出行的排列：ABC 为 `b 2 a c`，JKL 为 `k 5 j l`（三字母键都是“第 2 个字母 · 数字 · 第 1 个 · 第 3 个”）；PQRS 为 `s q 7 p r`，WXYZ 为 `z x 9 w y`。键角小字显示该键第一个字母（a/d/g/j/m/p/t/w）。
+- 2026-12-21 修正（第四版）：第三版在打开“数字行”时，长按弹出行里的数字会被去掉（只剩 `l j k`、预选字母）。原因是上游的“顶行长按”自动规则：数字行开着时把字母键长按里的单个数字全部删掉（设置“顶行长按”为默认的“自动”时）。现在 2–9 键在布局里标了 `holdAsLaidOut`（弹出内容完全按布局，不受数字行、长按符号、按使用次数排序等设置影响），并用 `alternateColumns` 固定为一行；代码里这 8 个键的弹出行固定为“居中一行 + 按住松手即选”，不受“经典弹出”“居中”“按住选择”设置影响。其他键行为不变。
 - 用法：底行「中/En」在九宫格与英文键盘之间切换；「123」打开数字键盘；「符」打开符号。
 - 替换方式：布局文件 `app/src/main/assets/layouts/zh_pinyin_t9.wmlayout.json` 是普通的 `.wmlayout.json`，可直接用手机里导出的布局文件替换（保留 `"id": "asset_zh_pinyin_t9"`），也可以在 App 里导入布局覆盖，不必重新编译。
 - 已知限制：只影响全新安装；已有安装需在“语言”里手动调整。

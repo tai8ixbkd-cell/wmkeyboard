@@ -51,7 +51,9 @@
         "a",
         "b",
         "c"
-       ]
+       ],
+       "holdAsLaidOut": true,
+       "alternateColumns": 4
       },
       {
        "label": "DEF",
@@ -62,7 +64,9 @@
         "d",
         "e",
         "f"
-       ]
+       ],
+       "holdAsLaidOut": true,
+       "alternateColumns": 4
       },
       {
        "label": "⌫",
@@ -81,7 +85,9 @@
         "g",
         "h",
         "i"
-       ]
+       ],
+       "holdAsLaidOut": true,
+       "alternateColumns": 4
       },
       {
        "label": "JKL",
@@ -92,7 +98,9 @@
         "j",
         "k",
         "l"
-       ]
+       ],
+       "holdAsLaidOut": true,
+       "alternateColumns": 4
       },
       {
        "label": "MNO",
@@ -103,7 +111,9 @@
         "m",
         "n",
         "o"
-       ]
+       ],
+       "holdAsLaidOut": true,
+       "alternateColumns": 4
       },
       {
        "label": "，",
@@ -132,7 +142,9 @@
         "q",
         "r",
         "s"
-       ]
+       ],
+       "holdAsLaidOut": true,
+       "alternateColumns": 5
       },
       {
        "label": "TUV",
@@ -143,7 +155,9 @@
         "t",
         "u",
         "v"
-       ]
+       ],
+       "holdAsLaidOut": true,
+       "alternateColumns": 4
       },
       {
        "label": "WXYZ",
@@ -155,7 +169,9 @@
         "x",
         "y",
         "z"
-       ]
+       ],
+       "holdAsLaidOut": true,
+       "alternateColumns": 5
       },
       {
        "label": "。",
