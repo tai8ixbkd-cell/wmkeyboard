@@ -10,7 +10,8 @@
 
 ## 状态总览
 
-APK：`out/WMKeyboard-siya.apk`（约 307 MiB / 322,072,791 字节，arm64-v8a，v2 签名，`apksigner verify` 通过；`aapt2 dump badging`：包名 `com.wasimaster.wmkeyboard.siya`，标签 `私人键盘`，versionCode 520 / versionName 0.6.9，minSdk 24）。
+APK：`out/WMKeyboard-siya.apk`（约 307 MiB / 322,077,379 字节，sha256 36f149ae…030b，arm64-v8a，v2 签名，`apksigner verify` 通过；`aapt2 dump badging`：包名 `com.wasimaster.wmkeyboard.siya`，标签 `私人键盘`，versionCode 520 / versionName 0.6.9，minSdk 24）。
+（2026-12-21 改名：应用名和输入法名均改为“私人键盘”；旧包保留为 `out/WMKeyboard-siya-v1.apk`。同一签名密钥，可直接覆盖安装。）
 
 | 项 | 内容 | 状态 |
 |---|---|---|
