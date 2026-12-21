@@ -28,6 +28,8 @@ import kotlinx.coroutines.flow.StateFlow
  */
 @Composable
 internal fun rememberAppUpdater(): AppUpdater {
+    // [siya-custom] network audit: no update checks, no APK downloads (see UpdateChannel).
+    if (!UpdateChannel.GITHUB) return NoAppUpdater
     val context = LocalContext.current
     val activity = context.findActivity()
     val updater = remember(context) { GithubAppUpdater(context.applicationContext) }

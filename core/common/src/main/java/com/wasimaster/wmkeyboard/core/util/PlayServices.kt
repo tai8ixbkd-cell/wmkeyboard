@@ -95,7 +95,14 @@ object PlayServices {
      * showing: each entry would resolve to the system face.
      */
     fun hasFontProvider(context: Context): Boolean =
-        channelAllowsGms && (fontProvider ?: probeFontProvider(context).also { fontProvider = it })
+        // [siya-custom] network audit: never ask Play services for downloadable
+        // fonts (a request the user did not make). Scripts fall back to the
+        // system faces, which carry Noto/CJK on every current Android.
+        !SIYA_NO_DOWNLOADABLE_FONTS &&
+            channelAllowsGms && (fontProvider ?: probeFontProvider(context).also { fontProvider = it })
+
+    /** [siya-custom] network audit switch for [hasFontProvider]. */
+    private val SIYA_NO_DOWNLOADABLE_FONTS: Boolean = true
 
     private fun probeInstalled(context: Context): Boolean = !BuildConfig.ENABLE_FDROID && runCatching {
         context.packageManager.getApplicationInfo(GMS_PACKAGE, 0).enabled

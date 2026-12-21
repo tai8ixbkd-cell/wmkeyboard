@@ -45,28 +45,24 @@
       {
        "label": "ABC",
        "output": "2",
-       "hint": "2",
+       "hint": "a",
        "longPress": [
-        "2"
-       ],
-       "flick": {
-        "left": "a",
-        "up": "b",
-        "right": "c"
-       }
+        "2",
+        "a",
+        "b",
+        "c"
+       ]
       },
       {
        "label": "DEF",
        "output": "3",
-       "hint": "3",
+       "hint": "d",
        "longPress": [
-        "3"
-       ],
-       "flick": {
-        "left": "d",
-        "up": "e",
-        "right": "f"
-       }
+        "3",
+        "d",
+        "e",
+        "f"
+       ]
       },
       {
        "label": "⌫",
@@ -79,41 +75,35 @@
       {
        "label": "GHI",
        "output": "4",
-       "hint": "4",
+       "hint": "g",
        "longPress": [
-        "4"
-       ],
-       "flick": {
-        "left": "g",
-        "up": "h",
-        "right": "i"
-       }
+        "4",
+        "g",
+        "h",
+        "i"
+       ]
       },
       {
        "label": "JKL",
        "output": "5",
-       "hint": "5",
+       "hint": "j",
        "longPress": [
-        "5"
-       ],
-       "flick": {
-        "left": "j",
-        "up": "k",
-        "right": "l"
-       }
+        "5",
+        "j",
+        "k",
+        "l"
+       ]
       },
       {
        "label": "MNO",
        "output": "6",
-       "hint": "6",
+       "hint": "m",
        "longPress": [
-        "6"
-       ],
-       "flick": {
-        "left": "m",
-        "up": "n",
-        "right": "o"
-       }
+        "6",
+        "m",
+        "n",
+        "o"
+       ]
       },
       {
        "label": "，",
@@ -135,43 +125,37 @@
       {
        "label": "PQRS",
        "output": "7",
-       "hint": "7",
+       "hint": "p",
        "longPress": [
-        "7"
-       ],
-       "flick": {
-        "left": "p",
-        "up": "q",
-        "right": "r",
-        "down": "s"
-       }
+        "7",
+        "p",
+        "q",
+        "r",
+        "s"
+       ]
       },
       {
        "label": "TUV",
        "output": "8",
-       "hint": "8",
+       "hint": "t",
        "longPress": [
-        "8"
-       ],
-       "flick": {
-        "left": "t",
-        "up": "u",
-        "right": "v"
-       }
+        "8",
+        "t",
+        "u",
+        "v"
+       ]
       },
       {
        "label": "WXYZ",
        "output": "9",
-       "hint": "9",
+       "hint": "w",
        "longPress": [
-        "9"
-       ],
-       "flick": {
-        "left": "w",
-        "up": "x",
-        "right": "y",
-        "down": "z"
-       }
+        "9",
+        "w",
+        "x",
+        "y",
+        "z"
+       ]
       },
       {
        "label": "。",

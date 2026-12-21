@@ -10,8 +10,8 @@
 
 ## 状态总览
 
-APK：`out/WMKeyboard-siya.apk`（约 307 MiB / 322,077,379 字节，sha256 36f149ae…030b，arm64-v8a，v2 签名，`apksigner verify` 通过；`aapt2 dump badging`：包名 `com.wasimaster.wmkeyboard.siya`，标签 `私人键盘`，versionCode 520 / versionName 0.6.9，minSdk 24）。
-（2026-12-21 改名：应用名和输入法名均改为“私人键盘”；旧包保留为 `out/WMKeyboard-siya-v1.apk`。同一签名密钥，可直接覆盖安装。）
+APK：`out/WMKeyboard-siya.apk`（约 307 MiB / 321,946,160 字节，sha256 b63e4e26…224e，arm64-v8a，v2 签名（同一把 siya 密钥），`apksigner verify` 通过；`aapt2 dump badging`：包名 `com.wasimaster.wmkeyboard.siya`，标签 `私人键盘`，versionCode 520 / versionName 0.6.9，minSdk 24，权限 51 项）。
+（2026-12-21 第三版：网络审计 + 九宫格长按修正，见 j、a；上一版保留为 `out/WMKeyboard-siya-v2.apk`，更早的为 `-v1`。同一签名密钥，可直接覆盖安装。）
 
 | 项 | 内容 | 状态 |
 |---|---|---|
@@ -24,6 +24,7 @@ APK：`out/WMKeyboard-siya.apk`（约 307 MiB / 322,077,379 字节，sha256 36f1
 | g | 数字键盘 0 键长按/滑动返回、🎤 键 | ✅ 已实现，编译通过 |
 | h | 768 条缺失界面字符串汉化 | ✅ 完成，aapt2 链接通过 |
 | i | AI 预填通义千问（DashScope） | ✅ 已实现，编译通过 |
+| j | 网络审计：关自动更新/下载字体/打字时自动拉汇率天气/GIF 热门/语言数据自动下载；删 2 条安装权限 | ✅ 已实现，编译通过 |
 
 > 所有项目均在构建机上编译、打包、签名通过，但**尚未在真机上实测**。建议安装后按下面各节的“用法”逐项试一遍，有问题把现象告诉我。
 
@@ -31,7 +32,8 @@ APK：`out/WMKeyboard-siya.apk`（约 307 MiB / 322,077,379 字节，sha256 36f1
 ## a. 默认中文九宫格拼音 + 英文全键盘
 
 - 作用：全新安装后启用的键盘为「中文 九宫格拼音（定制）」和「English QWERTY」两个，九宫格排第一，打开键盘即是九宫格。中文语言下九宫格布局排在全拼前面。
-- 九宫格布局：左侧拼音列（长按出中文标点），`分词 ABC DEF ⌫` / `GHI JKL MNO` / `PQRS TUV WXYZ`，每个键长按出对应数字、上/左/右滑出单个字母；底行 `中/En · 符 · 123 · 空格 · ⏎`。
+- 九宫格布局：左侧拼音列（长按出中文标点），`分词 ABC DEF ⌫` / `GHI JKL MNO` / `PQRS TUV WXYZ`；底行 `中/En · 符 · 123 · 空格 · ⏎`。
+- 2–9 键（2026-12-21 改）：**点按** = 正常九宫格拼音；**长按** = 在键的上方弹出一行（数字 + 该键字母），数字预先选中——按住不动松手就上屏数字；按住后**左右滑**选字母、松手上屏该字母。不再有上/左/右“轻扫”出字母（已删掉 flick），也没有上下方向。弹出行的排列：ABC 为 `b 2 a c`，JKL 为 `k 5 j l`（三字母键都是“第 2 个字母 · 数字 · 第 1 个 · 第 3 个”）；PQRS 为 `s q 7 p r`，WXYZ 为 `z x 9 w y`。键角小字显示该键第一个字母（a/d/g/j/m/p/t/w）。
 - 用法：底行「中/En」在九宫格与英文键盘之间切换；「123」打开数字键盘；「符」打开符号。
 - 替换方式：布局文件 `app/src/main/assets/layouts/zh_pinyin_t9.wmlayout.json` 是普通的 `.wmlayout.json`，可直接用手机里导出的布局文件替换（保留 `"id": "asset_zh_pinyin_t9"`），也可以在 App 里导入布局覆盖，不必重新编译。
 - 已知限制：只影响全新安装；已有安装需在“语言”里手动调整。
@@ -94,6 +96,13 @@ APK：`out/WMKeyboard-siya.apk`（约 307 MiB / 322,077,379 字节，sha256 36f1
 - 作用：AI 服务商默认设为“其他服务（OpenAI 兼容）”，地址预填 `https://dashscope.aliyuncs.com/compatible-mode/v1`，模型预填 `qwen-plus`（想更省钱可改为 `qwen-turbo`）。
 - 用法：在阿里云百炼控制台创建 API Key，到 App“设置 → AI → 服务商”的 API 密钥一栏填入即可使用 AI 改写、AI 回复、AI 建议等功能。
 - 已知限制：APK 中不包含任何密钥，未填密钥前所有 AI 功能不可用。
+
+## j. 网络审计（2026-12-21）
+
+- 结论：上游本身没有统计/分析、崩溃上报、广告 SDK；打字引擎（含 RIME 九宫格）没有联网代码。完整对照表见 `NETWORK_AUDIT-siya.md`。
+- 本次关掉的“没人要求就自己联网”：GitHub 检查更新/下载 APK（连同 `REQUEST_INSTALL_PACKAGES`、`UPDATE_PACKAGES_WITHOUT_USER_ACTION` 两条权限）；Play 服务可下载字体（改用系统字体）；打字时遇到金额/天气问题自动联网（现在要点一下条目）；GIF 面板一打开就拉“热门”（现在打开“最近”）；语言数据（emoji 关键词、n-gram）自动下载（现在只在按钮里手动下）。
+- 保留 `INTERNET`：AI（通义千问，含语音“AI 整理”，默认关）、语音模型/功能库下载、各在线工具都需要。长按空格语音默认用手机自带识别服务，联网与否由该服务决定；想要完全离线需在“语音输入”里下载离线模型（Hugging Face，国内可能连不上）。
+- 设置里“关于”页不再有“检查更新”。以后更新只能由我重新打包给你。
 
 ## 其他
 

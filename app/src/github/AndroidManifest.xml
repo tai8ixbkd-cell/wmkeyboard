@@ -8,22 +8,11 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <!--
-       Lets the app hand Android an update of itself. The file comes from this
-       project's own GitHub release, the app checks it against the checksum in
-       that release and against its own signing key before it offers to
-       install it, and nothing is installed until the user presses Install.
-       The app never installs any other package.
+       [siya-custom] network audit: this private build has no self-updater
+       (UpdateChannel.SIYA_NO_SELF_UPDATE), so it does not ask for
+       REQUEST_INSTALL_PACKAGES or UPDATE_PACKAGES_WITHOUT_USER_ACTION. The two
+       receivers below stay declared (not exported) and are never reached.
     -->
-    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
-
-    <!--
-       API 31 and up. Lets Android skip its own install screen once this app is
-       the installer of record for itself. It is a request, not a guarantee:
-       the first self-update always shows the screen, because the install that
-       is being replaced was made by a browser or by adb, and some devices show
-       it every time regardless. The flow treats the confirmation as normal.
-    -->
-    <uses-permission android:name="android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION" />
 
     <application>
         <!--

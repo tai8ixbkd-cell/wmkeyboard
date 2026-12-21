@@ -4119,8 +4119,9 @@ data class WeatherSettings(
      * waits for a tap first, so typing a weather question never reaches the
      * network by itself. The panel fetches on open either way. Off on F-Droid,
      * like [RateSourceSettings.autoFetch].
+     * [siya-custom] network audit: off here too (the chip waits for a tap).
      */
-    val autoFetch: Boolean = !BuildConfig.ENABLE_FDROID,
+    val autoFetch: Boolean = false,
     /** A line under the panel's numbers with the phase of the moon, as the Moon phase tool works it out (#1589). */
     val showMoon: Boolean = true,
 )
@@ -4378,7 +4379,8 @@ data class GifSettings(
      */
     val rememberSearch: Boolean = true,
     /** What the panels open on with no search to go back to; see [MediaOpenOn] (#1660, #1661). */
-    val openOn: MediaOpenOn = MediaOpenOn.TRENDING,
+    // [siya-custom] network audit: no trending request the moment the GIF panel opens.
+    val openOn: MediaOpenOn = MediaOpenOn.RECENT_GIFS,
     /**
      * A Recent chip on the GIF panel, listing the GIFs sent last (#597). Off
      * by default: it keeps a record of what was sent, which nobody asked for
@@ -4815,7 +4817,9 @@ data class KeyboardSettings(
      * download, so nothing here becomes unreachable; it becomes a button press.
      * The other channels keep the automatic behaviour.
      */
-    val autoDownloadLanguageData: Boolean = !BuildConfig.ENABLE_FDROID,
+    // [siya-custom] network audit: off, as on F-Droid. Chinese is bundled RIME/rime-ice;
+    // emoji keyword and n-gram packs download only from a button press.
+    val autoDownloadLanguageData: Boolean = false,
     /**
      * Link a language you add with the romanized languages of its own script
      * (see [RomanizedPairing]).
@@ -7548,8 +7552,9 @@ data class RateSourceSettings(
      * Off on F-Droid, for the same reason as
      * [KeyboardSettings.autoDownloadLanguageData]: users of that build expect
      * nothing to go online until they ask.
+     * [siya-custom] network audit: off here too (the chip waits for a tap).
      */
-    val autoFetch: Boolean = !BuildConfig.ENABLE_FDROID,
+    val autoFetch: Boolean = false,
 )
 
 /**
